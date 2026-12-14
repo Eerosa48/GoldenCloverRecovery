@@ -1,14 +1,14 @@
 # Project status
 
-Last updated 2026-12-14 · **Phase 0 — Initialization remains open**
+Last updated 2026-12-14 · **Phase 0 checks complete — awaiting owner review**
 
-**DNS confirmation remains outstanding.** Codex verified all three source backups. The owner confirmed the Codex configuration and reported ChatGPT's independent review of the published foundation. This follow-up changes only `PROJECT_STATUS.md` on `develop`. Phase 1 and website development have not begun.
+The owner confirmed that the GitHub Pages DNS check succeeded. Codex verified all three source backups in [`3e94b72`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/3e94b72262abf2c51d9dce3368b632c35328f4d7). The owner also confirmed the Codex configuration and reported ChatGPT's independent review of the published foundation. Both verification updates change only `PROJECT_STATUS.md` on `develop`. Phase 1 and website development have not begun.
 
 ## Phase 0 progress
 
 | Step | Evidence and remaining work |
 |---|---|
-| 0.1 Repository and hosting | Owner screenshot confirmed GitHub Pages `main:/docs`, custom domain and HTTPS. Codex verified public HTTPS responses. The separate DNS check remains open. |
+| 0.1 Repository and hosting | Complete. The owner's screenshot confirmed GitHub Pages `main:/docs`, the custom domain and HTTPS. Codex verified public HTTPS responses. On 2026-12-14 the owner confirmed a successful DNS check in GitHub Pages settings. No hosting or DNS changes were necessary. |
 | 0.2 Local tools | Verified Git 2.52.0.windows.1, Node.js 24.11.1 and npm 11.6.2 on Windows. The npm version came from installed package metadata. |
 | 0.3 Local workspace | Verified Codex opened the existing repository at its root. |
 | 0.4 Git repository | Verified the remote and initially clean tracked files. Only the ten foundation files were untracked. |
@@ -60,7 +60,7 @@ Both use reviewed GitHub revisions on `develop` as the shared record. Codex work
 
 ## Documentation gaps and risks
 
-The review found no blocking conflict between approved decisions. The earlier status combined hosting confirmation with unfinished DNS verification and listed collaboration verification before publication. The table above separates those checks.
+The review found no blocking conflict between approved decisions. The owner confirmed DNS separately from the HTTPS check, and ChatGPT verified collaboration after the foundation was published. Both earlier documentation gaps are resolved.
 
 | Area | Finding or concern | Codex recommendation for review |
 |---|---|---|
@@ -84,8 +84,8 @@ The business owner has yet to approve the asset selection, palette, typography, 
 
 ## Recommended next steps
 
-1. Obtain and review evidence of the production DNS configuration. Keep Step 0.1 open until that evidence is available. The earlier HTTPS checks alone do not confirm the DNS settings.
-2. Present the completed Phase 0 checks for owner review. Begin the [Phase 1 audit](ROADMAP.md) only after initialization approval. Prioritize assets, workflows, subscriptions, provider capabilities, privacy and measurable acceptance criteria.
+1. Present the completed Phase 0 checks for owner review and approval.
+2. Begin the [Phase 1 audit](ROADMAP.md) only after owner authorization. Prioritize assets, workflows, subscriptions, provider capabilities, privacy and measurable acceptance criteria.
 
 ## Update convention
 
