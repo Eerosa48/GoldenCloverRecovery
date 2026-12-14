@@ -1,0 +1,18 @@
+{
+  "description": "Remind Codex to recheck the project and authorization after compaction on Windows.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "^compact$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "true",
+            "commandWindows": "pwsh.exe -NoLogo -NoProfile -NonInteractive -Command \"if ([IO.File]::Exists('.git/HEAD') -and [IO.File]::Exists('scripts/context/Restore-ProjectContext.ps1') -and (Get-FileHash -LiteralPath 'scripts/context/Restore-ProjectContext.ps1' -Algorithm SHA256).Hash -cin '5BA42DA91BEF1C1C8F16E5F0D21240C528FE408703DA684F800A43CE7CFEDE4E','C90D066340BDE58FEC1303EA1B0763618701E643A23196B79ADBC9177EC764E0') { & './scripts/context/Restore-ProjectContext.ps1' }\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

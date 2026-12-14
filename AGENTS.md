@@ -13,5 +13,12 @@ These instructions apply to the entire repository. Read `project-docs/PROJECT_ST
 - Treat payments, identity, permissions, booking conflicts, privacy and data loss as high-risk. Do not build a raw card processor or medical records system. Use Square-hosted/SDK payment collection and server-side verification; no raw card data handled by our code. Never route potentially sensitive health-related data through unapproved services. See SECURITY.md.
 - Maintain the approved cost target. Document fees, limits, reliability and migration implications before proposing any service. Never activate paid plans or incur charges without approval.
 
+## Context and handoffs
+- At natural milestones, preserve the result, checks, unresolved work and next safe action in a concise progress note. During authorized documentation work, keep `project-docs/PROJECT_STATUS.md` current. Respect read-only scopes and keep private details out of shared records.
+- After any compaction, reread this file and the required documents above. Verify the repository, `develop`, HEAD, staged, unstaged and untracked changes. Reconcile the latest owner instructions and outstanding approvals with the work already done. Check partial results before retrying any operation. Pause on conflicting state or unclear authority.
+- Use milestones when reliable context readings are unavailable. Never invent or estimate a utilization percentage or use cumulative token consumption as a substitute. Numerical alerts remain disabled pending validation and independent review.
+- When transitioning, summarize authorized scope, branch and commit, unpublished changes, checks and gaps, blockers, pending decisions and next safe action. Recommend a fresh thread between major phases. Never create a thread automatically. A handoff, compaction or new phase grants no additional permission.
+- Follow these procedures even if the optional recovery hook is unavailable. See `project-docs/CONTEXT_MANAGEMENT.md` for verification and rollback.
+
 ## Communication
 Report what changed, why, files affected, tests performed/results, limitations, risks, owner actions and next recommended step. Use plain language for business-owner workflows. Do not assume ChatGPT can see uncommitted local files; share state via reviewed commits pushed to `develop`.
