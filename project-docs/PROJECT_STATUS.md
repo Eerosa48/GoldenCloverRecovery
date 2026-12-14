@@ -2,7 +2,15 @@
 
 Last updated 2026-12-14 · **Phase 1 audit in progress — Steps 1.1–1.3 complete**
 
-**Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`. The owner authorized Phase 1 through Step 1.3. Work stops here pending further authorization.
+**Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`. The owner authorized Phase 1 through Step 1.3. Further Phase 1 work requires separate authorization.
+
+## Development workflow — Context management assessment
+
+**2026-12-14 · Assessment complete. Implementation pending review.** The [context management assessment](CONTEXT_MANAGEMENT.md) records the Windows desktop and bundled CLI checks, supported hooks, measurement limits, handoff options, estimated costs and proposed tests. This separate workflow review leaves the website roadmap unchanged.
+
+Codex observed automatic compaction and rechecked project instructions and Git state on resumption. The CLI reported hook support. The inspected thread metadata supplied no context percentage. The desktop exposes a same-project thread creation interface for explicit requests. Codex verified Markdown rendering, table structure and local links for the three documentation files and confirmed that `docs/` matched `origin/main`. No custom hooks, App Server connection, alerts or thread creation were tested.
+
+**Pending review by ChatGPT and the project owner.** Codex recommends testing recovery and milestone handoffs first. Consider the proposed 70%, 80% and 90% alerts separately, only after validating measurements against native context readings. Until then, utilization may be unknown. No automation, configuration, instruction or website changes were made. The [changelog](../CHANGELOG.md) records this documentation update.
 
 ## Phase 1 — Website, asset and content review
 
@@ -107,8 +115,9 @@ The business owner has yet to approve the asset selection, palette, typography, 
 
 ## Recommended next steps
 
-1. Have ChatGPT independently review the three reports on `develop`. Ask the business owner to check the public facts, priorities, asset permissions and review responsibilities above.
-2. Await explicit owner authorization before further Phase 1 work. The remaining [roadmap](ROADMAP.md) topics include business workflows, subscriptions, provider capabilities, costs and data/privacy needs. No implementation or migration has been authorized.
+1. Have ChatGPT and the project owner review the [context management proposal](CONTEXT_MANAGEMENT.md). Obtain approval before any recovery pilot, measurement experiment or change to Codex settings or contributor instructions.
+2. Have ChatGPT independently review the three website audit reports on `develop`. Ask the business owner to check the public facts, priorities, asset permissions and review responsibilities above.
+3. Await explicit owner authorization before further Phase 1 work. The remaining [roadmap](ROADMAP.md) topics include business workflows, subscriptions, provider capabilities, costs and data/privacy needs. No implementation or migration has been authorized.
 
 ## Update convention
 
