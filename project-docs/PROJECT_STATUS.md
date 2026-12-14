@@ -1,10 +1,33 @@
 # Project status
 
-Last updated 2026-12-14 · **Phase 0 checks complete — awaiting owner review**
+Last updated 2026-12-14 · **Phase 1 audit in progress — Steps 1.1–1.3 complete**
 
-The owner confirmed that the GitHub Pages DNS check succeeded. Codex verified all three source backups in [`3e94b72`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/3e94b72262abf2c51d9dce3368b632c35328f4d7). The owner also confirmed the Codex configuration and reported ChatGPT's independent review of the published foundation. Both verification updates change only `PROJECT_STATUS.md` on `develop`. Phase 1 and website development have not begun.
+**Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`. The owner authorized Phase 1 through Step 1.3. Work stops here pending further authorization.
 
-## Phase 0 progress
+## Phase 1 — Website, asset and content review
+
+| Completed step | Results recorded on 2026-12-14 |
+|---|---|
+| [1.1 Website technical audit](WEBSITE_AUDIT.md) | All 80 local references resolved. Twelve booking links lead to one MassageBook list. Four pages showed 48 px horizontal overflow at 900 and 1,024 CSS px. Without scripts the mobile menu stayed closed and 62 reveal targets remained transparent under normal motion settings. Booking text contrast measured 2.59 to 1. |
+| [1.2 Branding and asset inventory](ASSET_INVENTORY.md) | Cataloged all 36 files, including 19 images and ten fonts. The 5,001 × 5,001 Instagram PNG occupies 1,335,709 bytes for a 36–40 px display. All five CSS faces declare 800 while the files report 400 or 700. All ten credited filenames resolve. Reuse rights remain unverified. |
+| [1.3 Content and service inventory](CONTENT_INVENTORY.md) | Mapped the five pages, four service categories, repeated business facts, calls to action, credits, policy gaps and claims requiring review. Local pages publish no prices and only the IV service gives a typical duration. Provider-side details remain unknown. |
+
+### Verification and limits
+
+Codex compared production files with `origin/main`, parsed local links and fragments, syntax-checked all four inline scripts, decoded the images, checked font metadata and matched the inventory against Git file sizes and credits. Local Chrome 159 tests covered five pages at 14 widths from 320 to 1,440 CSS px, menu and anchor behavior, blocked scripts and reduced motion. Markdown rendering, local source references and table structure were checked. [CHANGELOG.md](../CHANGELOG.md) records this documentation work.
+
+The local browser tests blocked external frames and requests. Actual Apple devices, other browser engines, assistive technology, production performance and provider flows remain untested. No private records were accessed, transactions initiated or services activated. The site still has no application build or type-check setup. The review made no changes to the website, hosting or DNS.
+
+### Questions for owner review
+
+- Which services, appointment days, locations, contact channels, staff designations and published facts are current? Where should customers see prices, durations, eligibility and policies?
+- Which logo and photography originals, releases, credits and webfont permissions are available? Which visual characteristics should carry forward? No final design has been approved.
+- Who will review therapeutic outcomes, prenatal positioning and safety language, IV claims and combined treatment descriptions? Which third-party embeds and communication channels are suitable under D16?
+- Which legacy URLs and booking expectations need additional checks against actual customer workflows? Decisions D14–D18 remain open. The audit recommendations have not been implemented.
+
+## Phase 0 — Completed initialization record
+
+The owner confirmed that the GitHub Pages DNS check succeeded. Codex verified all three source backups in [`3e94b72`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/3e94b72262abf2c51d9dce3368b632c35328f4d7). The owner also confirmed the Codex configuration and reported ChatGPT's independent review of the published foundation. Both verification updates changed only `PROJECT_STATUS.md` on `develop`.
 
 | Step | Evidence and remaining work |
 |---|---|
@@ -28,7 +51,7 @@ The public [GitHub repository](https://github.com/Eerosa48/GoldenCloverRecovery)
 
 All five HTML pages and the stylesheet at [goldencloverrecovery.com](https://goldencloverrecovery.com/) returned HTTPS 200 and matched local text after line-ending normalization. The site also contains 19 images and ten font files across five families. All 80 local references resolved, including four service anchors. All 12 booking links share one MassageBook destination.
 
-The audit did not test live bookings, payments, device layouts, private hosting settings, live binary assets, archive restoration or compliance. There is no Astro application or build/type-check configuration yet.
+The Phase 0 audit did not test live bookings, payments, device layouts, private hosting settings, live binary assets, archive restoration or compliance. The Phase 1 browser measurements above cover local desktop layouts only.
 
 ### Step 0.6 — Source backup verification, 2026-12-14
 
@@ -84,8 +107,8 @@ The business owner has yet to approve the asset selection, palette, typography, 
 
 ## Recommended next steps
 
-1. Present the completed Phase 0 checks for owner review and approval.
-2. Begin the [Phase 1 audit](ROADMAP.md) only after owner authorization. Prioritize assets, workflows, subscriptions, provider capabilities, privacy and measurable acceptance criteria.
+1. Have ChatGPT independently review the three reports on `develop`. Ask the business owner to check the public facts, priorities, asset permissions and review responsibilities above.
+2. Await explicit owner authorization before further Phase 1 work. The remaining [roadmap](ROADMAP.md) topics include business workflows, subscriptions, provider capabilities, costs and data/privacy needs. No implementation or migration has been authorized.
 
 ## Update convention
 
