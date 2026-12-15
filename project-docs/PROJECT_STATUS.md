@@ -1,10 +1,10 @@
 # Project status
 
-Last updated 2026-12-14 · **Phase 1 audit in progress — Steps 1.1–1.4 complete**
+Last updated 2026-12-15 · **Phase 1 audit in progress — Steps 1.1–1.5 complete**
 
 **Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`.
 
-**Current milestone.** The owner authorized documentation and publication of [Step 1.4 — Business operations and workflows](BUSINESS_OPERATIONS.md) on `develop`. The assessment is complete. Step 1.5 and subsequent work require separate owner authorization.
+**Current milestone.** Step 1.5 is complete for the owner-reported [systems, subscriptions and cost baseline](BUSINESS_OPERATIONS.md). Work began on clean `develop` at published revision [`727e1fd`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/727e1fd498b41078264973d6a7c8e0314625b957). The owner authorized committing and publishing the eight Step 1.5 documents to `develop` for ChatGPT's independent review. Step 1.6 has not started and requires further owner authorization after review.
 
 ## Development workflow — Recovery-first initiative concluded
 
@@ -24,22 +24,32 @@ Final validation covered the eight intended paths, PowerShell syntax, script has
 
 ## Phase 1 — Website and business audit
 
-| Completed step | Results recorded on 2026-12-14 |
+| Completed step | Results |
 |---|---|
 | [1.1 Website technical audit](WEBSITE_AUDIT.md) | All 80 local references resolved. Twelve booking links lead to one MassageBook list. Four pages showed 48 px horizontal overflow at 900 and 1,024 CSS px. Without scripts the mobile menu stayed closed and 62 reveal targets remained transparent under normal motion settings. Booking text contrast measured 2.59 to 1. |
 | [1.2 Branding and asset inventory](ASSET_INVENTORY.md) | Cataloged all 36 files, including 19 images and ten fonts. The 5,001 × 5,001 Instagram PNG occupies 1,335,709 bytes for a 36–40 px display. All five CSS faces declare 800 while the files report 400 or 700. All ten credited filenames resolve. Reuse rights remain unverified. |
 | [1.3 Content and service inventory](CONTENT_INVENTORY.md) | Mapped the five pages, four service categories, repeated business facts, calls to action, credits, policy gaps and claims requiring review. Local pages publish no prices and only the IV service gives a typical duration. Provider-side details remain unknown. |
 | [1.4 Business operations and workflows](BUSINESS_OPERATIONS.md) | Consolidated the seven areas assessed by the owner and ChatGPT. The owner confirmed the published business information, all four active service categories and mobile IV availability. The assessment separates current practice, uncertainty, desired workflows, recommendations, deferrals and exclusions. |
+| [1.5 Existing systems, subscriptions and cost baseline](BUSINESS_OPERATIONS.md) | Recorded the owner's current tools, expense categories and communication preferences. Corrected the inventory workflow and documented the free-first policy and approved brand direction. |
 
-### Step 1.4 — Documentation checks and remaining questions
+### Step 1.5 — 2026-12-15
+
+The [roadmap](ROADMAP.md) previously specified a Phase 1 exit gate without a separate Step 1.5 checklist. The owner's description of current systems, subscriptions and costs supplies the requested baseline. The broader audit remains open for provider capabilities, data flows and privacy review.
+
+- **Current operations.** MassageBook Practice handles all bookings and intake forms. Most prepayments go through MassageBook. Square is the preferred card processor and manages domain registration. The owner manually records financial information in Notes. No inventory tracking system is established. Recording supplies received and updating quantities are proposed future steps.
+- **Policy and design.** [D19 and D20](DECISIONS.md) record the free-first policy and recognizable brand evolution. The [design system](DESIGN_SYSTEM.md) reserves the comparison of three exploratory directions for Phase 3. The owner holds the production screenshots outside the shared documentation.
+- **Still uncertain.** Verify booking approval settings, calendar synchronization, permitted integration methods and costs. Confirm how to retain the established number and whether direct SMS automation or synchronization is possible. Mobile massage availability, social inquiries, secondary payment methods and reporting exports also remain open.
+
+**Verification.** Codex checked the eight files listed in the [changelog](../CHANGELOG.md) for Markdown rendering, tables, local links, requirement and decision references, and whitespace. Checks passed. Review found no private account details, financial records, exact expenses or screenshots in the changes. All 36 production paths matched `origin/main` with only the previously documented Windows line endings in three files. No application build or type checks apply to these documentation edits. Provider accounts, invoices and live workflows were outside scope.
+
+### Step 1.4 — Documentation checks and remaining questions · 2026-12-14
 
 Codex verified the clean starting revision `33ae70c` against GitHub and checked the assessment, this status file and the [changelog](../CHANGELOG.md). All seven categories were reviewed against the owner's findings. Markdown rendering, table structure, local links, decision and requirement references, and whitespace checks passed. Review of the additions found no credentials, private records or exports. All 36 production files matched `origin/main` apart from the three previously documented line-ending differences. This step involved no application build, live site testing, provider access or configuration changes.
 
-- **Current operations.** Confirm mobile massage availability, social booking requests, MassageBook approval settings, calendar synchronization, actual payment methods and devices, and use of QuickBooks or spreadsheets.
 - **Scope and authority.** Review native booking against MassageBook continuity, guest and new-account approval even after prepayment, gift entitlements, digital storefront scope and the future priority of self-service and accounting. The owner prefers one shared administrator account. ChatGPT recommended evaluating individual identities with equivalent authority and a shared workspace. Authentication remains undecided.
 - **Feasibility.** Later assessments must check provider capabilities and permissions, subscription and usage costs, data flows, consent, retention, professional obligations, backups and recovery. The assessment changes no requirements, architecture, provider selections or release commitments. D14–D18 remain open.
 
-### Website review checks and limits — Steps 1.1–1.3
+### Website review checks and limits — Steps 1.1–1.3 · 2026-12-14
 
 Codex compared production files with `origin/main`, parsed local links and fragments, syntax-checked all four inline scripts, decoded the images, checked font metadata and matched the inventory against Git file sizes and credits. Local Chrome 159 tests covered five pages at 14 widths from 320 to 1,440 CSS px, menu and anchor behavior, blocked scripts and reduced motion. Markdown rendering, local source references and table structure were checked. [CHANGELOG.md](../CHANGELOG.md) records this documentation work.
 
@@ -48,7 +58,7 @@ The local browser tests blocked external frames and requests. Actual Apple devic
 ### Questions for owner review
 
 - Which prices and durations should be visible, and where should customers see eligibility and policies? How should pending appointments, selective deposits and declined prepaid requests be handled?
-- Which logo and photography originals, releases, credits and webfont permissions are available? Which visual characteristics should carry forward? No final design has been approved.
+- Which logo and photography originals, releases, credits and webfont permissions are available? Which assets should carry forward within the approved brand direction?
 - Who will review therapeutic outcomes, prenatal positioning and safety language, IV claims and combined treatment descriptions? Which third-party embeds and communication channels are suitable under D16?
 - Which legacy URLs and booking expectations need additional checks against actual customer workflows? Decisions D14–D18 remain open. The audit recommendations have not been implemented.
 
@@ -100,7 +110,7 @@ ChatGPT prepared the initial documentation. After publication, the owner reporte
 
 ## Approved direction and collaboration
 
-[D01–D13](DECISIONS.md) govern this work. Preserve `docs/` and production settings until an approved migration. Use static-first Astro, HTML, CSS, TypeScript and reusable design tokens. Cloudflare is the hosting target. Retain MassageBook as the single booking calendar initially. Use Square-backed checkout where appropriate with server-side verification and no raw card handling. Prefer provider dashboards until custom administration is justified.
+[D01–D13, D19 and D20](DECISIONS.md) govern this work. Preserve `docs/` and production settings until an approved migration. Use static-first Astro, HTML, CSS, TypeScript and reusable design tokens. Cloudflare is the hosting target. Retain MassageBook as the single booking calendar initially. Use Square-backed checkout where appropriate with server-side verification and no raw card handling. Prefer provider dashboards until custom administration is justified.
 
 Target $0 in additional fixed monthly website infrastructure costs. Expenses require approval. Keep secrets, customer and medical data, private exports and backups outside Git. Exclude AI chatbots and custom medical records. Combine build and type checks with manual desktop, iPhone and iPad testing. Initialization authorizes no application setup, service signup, paid plan, hosting change or deployment.
 
@@ -134,8 +144,9 @@ The business owner has yet to approve the asset selection, palette, typography, 
 
 ## Recommended next steps
 
-1. Have ChatGPT independently review the published [business operations assessment](BUSINESS_OPERATIONS.md) on `develop` alongside the three website audit reports. Ask the owners to confirm the remaining uncertainties and review responsibilities.
-2. Await explicit owner authorization for Step 1.5. Remaining Phase 1 [roadmap](ROADMAP.md) topics include subscriptions, provider capabilities, costs and data/privacy needs. No implementation or migration has been authorized.
+1. Have ChatGPT independently review the published Step 1.5 revision on `develop`, including the inventory correction, cost policy, brand direction and unchanged production files. Await further owner authorization after that review.
+2. After separate authorization, begin **Step 1.6 — MassageBook integration investigation** with current official documentation. Compare Practice plan support for links, embeds and any permitted APIs. Distinguish documented capabilities from account settings and unknowns.
+3. Check how each option would preserve one authoritative calendar, prevent conflicting bookings, handle approvals and prepayments, and keep intake and saved methods with approved providers. Identify costs, data exposure, export limits and a fallback that preserves the existing booking link. No provider, implementation or migration decision has been made by this assessment.
 
 ## Update convention
 

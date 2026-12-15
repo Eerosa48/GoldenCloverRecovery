@@ -1,9 +1,32 @@
 # Design system
 
-Status: design direction only; no palette, fonts, layouts or brand refresh approved yet.
+**Approved direction · 2026-12-15 · [D20](DECISIONS.md).** Golden Clover Recovery 2.0 should feel like a recognizable evolution of the original website. The business owner wants to keep the primary colors or close variations. The project owner welcomes thoughtful modernization within that constraint. **No final palette, visual design, typography or layout has been approved.**
 
-Retain recognizable approved branding and useful photography. Verify licenses and asset quality. Audit existing logos, colors, typography, photos and content before deciding what to retain or replace. Business owner approves visual direction and content. Prioritize calm, professional, clear, trustworthy presentation and usability rather than ornamental complexity.
+## References for Phase 3
 
-Use centralized CSS design tokens for colors, typography, spacing, layout widths, breakpoints, borders, shadows and motion. Build reusable header/navigation, footer, page layout, service/product cards, buttons, forms, alerts and common states as needed. Design for mobile first with accessible navigation, readable contrast, visible focus, meaningful alt text, reduced-motion support and clear form labels. Test desktop and actual iPhones/iPads. Avoid unnecessary third-party templates, UI frameworks and tracking.
+The project owner has collected a complete set of production website screenshots. During the design phase, consult those references alongside the [asset inventory](ASSET_INVENTORY.md) and [website audit](WEBSITE_AUDIT.md). Get the references from the owner when needed and keep the archive outside the public repository. Do not assume a local copy is available.
 
-Pending: asset inventory and usage rights; approved brand palette/typography; navigation and sitemap; page mockups; component states and responsive layouts; accessibility review. Record approved token values and component conventions here after design review.
+Keep the palette recognizable through gold, periwinkle or indigo hues and warm neutrals. Retain relevant branding such as the clover and authentic business imagery where rights, consent and quality permit. Verify webfont permissions before reuse. Aim for a calm, professional presentation with clear paths to services, contact and booking.
+
+## Three directions to explore
+
+Compare these options during [Phase 3](ROADMAP.md) using the same content and representative tasks. All three remain exploratory.
+
+| Direction | What to explore |
+|---|---|
+| Faithful Evolution | Stay closest to the original palette, branding and presentation. Modernize layout, spacing, navigation and usability. |
+| Refined Evolution | Develop richer relationships between the existing colors and complementary shades. Refine typography, layered surfaces and visual hierarchy. |
+| Contemporary Evolution | Explore larger changes to composition, type and interaction while retaining recognizable color relationships, branding and imagery. |
+
+## How to compare the options
+
+- **Recognition and consistency.** Carry the same visual language through public pages, booking, storefront, checkout and customer account screens where those features are approved and provider controls allow. Give the administrative dashboard a complementary appearance focused on readable information and efficient tasks. These examples add no release commitments.
+- **Color and depth.** Explore restrained gradients, smooth color transitions, layered surfaces and subtle shadows. Keep text and controls legible across each background. The existing gold booking text on indigo measured 2.59 to 1 in the audit. Compare changes to shades and text colors against the WCAG 2.2 AA target.
+- **Type and layout.** Compare modern typography, spacing and hierarchy from mobile through tablet and desktop. Check wrapping, enlarged text, keyboard navigation, visible focus, meaningful alternative text and clear form labels. Include Windows desktop browsers and actual iPhones and iPads in validation.
+- **Motion and performance.** Use purposeful animation and microinteractions to indicate changes such as focus or confirmation. Respect reduced motion. Keep essential content and navigation available if effects or scripts fail. Check loading and responsiveness on mobile before retaining an effect.
+
+## Shared implementation conventions
+
+Use centralized CSS design tokens for colors, typography, spacing, layout widths, breakpoints, borders, shadows and motion. Use reusable Astro components for shared layouts, navigation, footers, cards, buttons, forms, notices and their states. Avoid unnecessary templates, frameworks and tracking.
+
+The business owner approves the final direction, content, asset selections, palette, type, navigation, sitemap and representative responsive layouts. Record chosen token values, component states and accessibility checks here after design review.

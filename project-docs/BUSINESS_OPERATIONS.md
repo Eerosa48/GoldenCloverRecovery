@@ -1,12 +1,27 @@
 # Business operations and workflows
 
-Phase 1 · Step 1.4 · 2026-12-14 · [Project status](PROJECT_STATUS.md)
+Phase 1 · Step 1.4 assessment on 2026-12-14 · Step 1.5 baseline on 2026-12-15 · [Project status](PROJECT_STATUS.md)
 
-The project owner and ChatGPT assessed how Golden Clover Recovery operates today and what the business would like to do in the future. This record consolidates that assessment. **No feature, provider change, architecture or release scope was approved in this step.** The [decision log](DECISIONS.md), [requirements](REQUIREMENTS.md) and [security safeguards](SECURITY.md) still govern the project.
+The project owner and ChatGPT assessed seven areas of business operations in Step 1.4. The business owner clarified the current systems, subscriptions and workflows in Step 1.5. **No feature, provider change, architecture or release scope was approved in either step.** The [decision log](DECISIONS.md), [requirements](REQUIREMENTS.md) and [security safeguards](SECURITY.md) still govern the project.
 
 **How to read this assessment.** Confirmed practices come from the owner. Reported practices and open questions need verification. Owner goals describe desired behavior, including any conditions the owner considers essential. Options, deferrals and exclusions are identified separately. ChatGPT's recommendation on administrator identities appears in section G. No provider settings, private records or live transactions were inspected.
 
-Across all seven areas, the owner wants one cohesive Golden Clover Recovery experience and straightforward mobile administration. Prefer existing provider functions, systems that can exchange and export data, and modular features that can be maintained and switched on or off independently. Avoid duplicate records and add automation or external dependencies only where justified. The target remains $0 in additional fixed monthly website infrastructure costs. Any new expense requires approval.
+Across all seven areas, the owner wants one cohesive Golden Clover Recovery experience and straightforward mobile administration. Prefer existing provider functions, systems that can exchange and export data, and modular features that can be maintained and switched on or off independently. Avoid duplicate records and add automation or external dependencies only where justified.
+
+## Existing systems, subscriptions and cost baseline
+
+The following reflects the business owner's account as of 2026-12-15. It identifies the types of costs already associated with operations. Exact charges, billing records and private account details stay outside Git.
+
+| System or expense | Current use | Cost baseline |
+|---|---|---|
+| MassageBook Practice | Central appointment management, intake forms and most advance payments | Existing paid plan. Confirm which integration options, if any, the plan includes. |
+| Square | Primarily card processing and management of the existing domain registration | The owner reports no paid Square software subscription. Transaction processing fees apply. Account for domain renewal separately. |
+| Website hosting | GitHub Pages publishes the existing site, as recorded in the [architecture](ARCHITECTURE.md). | Domain registration and hosting are separate. No change to either is planned in this assessment. |
+| Google services | Google Calendar is the preferred calendar view. Current synchronization is unverified. | No paid Google subscription. |
+| Accounting | Manual recordkeeping described in section F | No paid accounting software subscription. |
+| Advertising and other software | No paid advertising services, other professional software subscriptions or reusable personal software licenses identified | No additional plan or license to rely on when evaluating options. |
+
+The [free-first policy](PROJECT_OVERVIEW.md) applies to development and ongoing operations. Track any proposed additional expense separately from existing subscriptions, renewals and per-transaction fees. The $0 target covers **additional fixed monthly website infrastructure**. It does not estimate total business spending.
 
 ## A. Business information and services
 
@@ -23,9 +38,9 @@ Across all seven areas, the owner wants one cohesive Golden Clover Recovery expe
 
 ## B. Appointments and scheduling
 
-**Confirmed today.** Requests come through MassageBook, phone, SMS, email and in person. Availability changes periodically. The [website audit](WEBSITE_AUDIT.md) found that all 12 booking links lead to one MassageBook service list.
+**Confirmed today.** Customers may first make contact through MassageBook, phone, SMS, email or in person. The owner manages **all bookings in MassageBook**, regardless of how the customer first got in touch. **All intake forms are handled exclusively through MassageBook.** Availability changes periodically. The [website audit](WEBSITE_AUDIT.md) found that all 12 booking links lead to one MassageBook service list.
 
-**Needs confirmation.** Social media may also generate requests. The owner believes MassageBook requires approval. Verify the actual approval settings, whether MassageBook syncs with Google Calendar, which changes flow in each direction and how the owner records requests from other channels.
+**Needs confirmation.** Social media may also generate inquiries. The owner believes bookings require approval. Verify which requests actually await approval, whether MassageBook syncs with Google Calendar and which changes flow in each direction. The existing intake process gives no assurance that another system may access or copy forms.
 
 ### Owner goals for an appointment
 
@@ -43,7 +58,12 @@ Across all seven areas, the owner wants one cohesive Golden Clover Recovery expe
 
 ## C. Payments and checkout
 
-**Current direction and reported practice.** Square remains the preferred processor under D06. Reported methods include cards, Apple Pay, Venmo, Zelle and cash. The owner has a Square reader and reportedly accepts cards directly on an iPhone. PayPal use is unconfirmed. Google Pay is believed to be unused. The exact payment setup and reconciliation process still need confirmation.
+**Confirmed today**
+
+- Relatively few customers pay in advance. Those payments generally go through MassageBook. Some customers keep a payment method on file there, which the owner can charge for applicable late cancellation and no-show fees.
+- The owner prefers Square for card payments because of its convenience, tap-to-pay capability and her experience with transfer times. The business also accepts cash, Venmo and Zelle.
+
+**Reported or unverified.** The owner has a Square reader. Earlier reports mentioned accepting cards directly on an iPhone and using Apple Pay. PayPal use is unconfirmed and Google Pay is believed to be unused. Verify how payments are reconciled, which processor handles MassageBook transactions and whether any other system may use a saved method.
 
 **Owner goals**
 
@@ -59,7 +79,11 @@ Across all seven areas, the owner wants one cohesive Golden Clover Recovery expe
 
 ## D. Customer management and communications
 
-**Starting point.** The owner wants better organized customer records and prefers the existing business email address and phone number. The assessment did not establish where every record or message is kept, which systems share it or how consent is recorded today.
+**Confirmed today.** The business has used the same public mobile number for approximately four years. Carrier and account details stay private.
+
+**Owner preference.** Retain the established number as a dedicated business line. Prioritize continuity of the number, existing business email and sender identity in future integrations wherever feasible. The owner also wants better organized customer records.
+
+**Needs investigation.** Direct SMS automation and message synchronization through the current number are unverified. Check whether the number can be retained, how replies would work and how to restrict access to authorized business messages. Current record locations, sharing and consent tracking also need confirmation.
 
 ### Owner goals for accounts and communication
 
@@ -80,7 +104,7 @@ Across all seven areas, the owner wants one cohesive Golden Clover Recovery expe
 
 ## E. Products, gift cards and inventory
 
-**Confirmed today.** The business sells no physical products. The owner records supplies received and updates quantities. Supplier purchases are made manually outside the website.
+**Confirmed today.** The business sells no physical products and has no established inventory tracking system. Supplier purchases are made manually outside the website.
 
 ### Owner goals for gifts and packages
 
@@ -91,11 +115,12 @@ Across all seven areas, the owner wants one cohesive Golden Clover Recovery expe
 | Deliver | Allow personal messages, scheduled delivery, redemption links, QR codes and optional account linking. |
 | Redeem | Maintain secure records of issuance, remaining money, service entitlements and redemption. Prevent duplicate or unauthorized use. Track gift balances and rights to services separately from physical stock. |
 
-### Owner goals for supplies and merchandise
+### Proposed workflow for supplies and merchandise
 
+- The owner would continue to order externally. When supplies arrive, the owner would manually record the items received and update stock quantities.
 - Track quantities, units, adjustments, costs, expiration dates and inventory history for internal supplies and any future in-person merchandise. Support lot and expiration tracking as applicable after clinical and regulatory review.
 - Estimate usage by service and duration. Where appropriate, deduct the estimate after a completed appointment. Allow manual corrections and reconciliation with physical counts. Estimates cannot replace actual stock verification or required clinical inventory procedures.
-- Show estimated remaining stock, usage trends, depletion dates and restocking needs. Maintain editable supplier details, purchasing links and purchase history. The owner would continue to initiate purchases externally and record receipts.
+- Show estimated remaining stock, usage trends, depletion dates and restocking needs. Maintain editable supplier details, purchasing links and purchase history.
 - Allow independent activation and deactivation of products, categories and the storefront. Retain appropriate history for inactive items and supplies.
 
 **Future possibilities.** Physical merchandise and physical gift cards may eventually be sold in person. Downloadable digital products are another option. Paid subscriptions and premium memberships remain disabled and deferred.
@@ -106,7 +131,9 @@ Across all seven areas, the owner wants one cohesive Golden Clover Recovery expe
 
 ## F. Accounting and business analytics
 
-**Needs confirmation.** QuickBooks and spreadsheets may be in use. Confirm the current tools, division of work and available exports later. The owner wants reports that work with professional accounting processes. Replacing comprehensive accounting software is outside the assessment's scope.
+**Confirmed today.** The owner primarily gathers financial information manually from MassageBook and Square and records it in Notes. Any secondary use of spreadsheets or other tools remains unconfirmed.
+
+**Owner preference.** Reports should work with professional accounting processes. Replacing comprehensive accounting software is outside the assessment's scope.
 
 **Owner goals**
 
@@ -157,11 +184,11 @@ These tensions remain open. The [approved direction](PROJECT_OVERVIEW.md) and [r
 
 ## Evidence still needed
 
-These are dependencies for later authorized assessments. No provider comparison, cost analysis, compliance determination or technical trial was performed in Step 1.4.
+The baseline records current use. Provider comparisons, plan entitlements, cost estimates for changes, compliance determinations and technical trials remain for later authorized assessments.
 
-- **Business and provider review.** Confirm uncertain practices above, current subscriptions, account permissions, supported workflows, synchronization limits, export options and responsibility for each record. Distinguish an available provider feature from one available on the business's plan.
-- **Costs and continuity.** Check fixed and usage-based charges, transaction and messaging fees, limits, reliability, support, migration effort and alternatives if an integration fails. Keep D10's cost target and approval rule.
+- **Business and provider review.** Confirm uncertain practices above, account permissions, supported workflows, synchronization limits, export options and responsibility for each record. Distinguish an advertised feature from one available on the business's plan.
+- **Costs and continuity.** Apply the [paid service review](PROJECT_OVERVIEW.md) to potential changes, including processing and messaging fees, support and fallback options if an integration fails.
 - **Privacy and professional review.** Under D16, assess data flows, contracts, consent, retention, access, deletion, clinical responsibilities and commerce obligations with appropriate reviewers. Include third-party embeds, notifications and analytics. Keep private evidence outside the public repository.
 - **Technical feasibility and recovery.** Check the [architecture assumptions](ARCHITECTURE.md), authentication needs, provider boundaries and portability under D14 and D18. Identify safe ways to verify concurrent bookings, payment retries, gift redemption and suspension using synthetic data and sandbox environments. Under D17, confirm independent backups, export coverage, recovery targets and restore testing. Repository visibility remains a separate D15 decision after safe migration.
 
-Step 1.4 ends with this assessment. Further work requires explicit owner authorization.
+The next proposed investigation is [Step 1.6 — MassageBook integration](ROADMAP.md). It requires separate owner authorization.

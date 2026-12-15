@@ -23,4 +23,11 @@ Initial record, 2026-12-14. Approved decisions reflect the owners' conversation;
 | D17 | Pending | Final backup schedule, off-site destination, recovery targets and supported provider exports. |
 | D18 | Pending | Final Square APIs, booking provider, communications, admin authentication, catalog and hosting configuration based on audit. |
 
+## 2026-12-15 — Owner-approved direction
+
+| ID | Status | Decision and trade-offs |
+|---|---|---|
+| D19 | Approved | Extend D10's free-first approach across development and operations. Avoid new recurring costs during initial development unless essential business, security, privacy or reliability needs justify them. The [paid service review](PROJECT_OVERVIEW.md) compares costs, limits, free alternatives and exit options. A justified need still requires explicit owner approval before spending. |
+| D20 | Approved | Evolve the existing brand under D03 and D04. Preserve recognition through the original primary colors or close variations while allowing changes for readability, accessibility and usability. Compare the three [exploratory directions](DESIGN_SYSTEM.md) in Phase 3. The final palette, typography, assets and layouts remain undecided. |
+
 Append new decisions with date, status, rationale, trade-offs and owner approval. Do not rewrite history to make unapproved proposals appear approved.
