@@ -1,12 +1,14 @@
 # Project status
 
-Last updated 2026-12-14 · **Phase 1 audit in progress — Steps 1.1–1.3 complete**
+Last updated 2026-12-14 · **Phase 1 audit in progress — Steps 1.1–1.4 complete**
 
-**Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`. The owner authorized Phase 1 through Step 1.3. Further Phase 1 work requires separate authorization.
+**Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`.
+
+**Current milestone.** The owner authorized documentation and publication of [Step 1.4 — Business operations and workflows](BUSINESS_OPERATIONS.md) on `develop`. The assessment is complete. Step 1.5 and subsequent work require separate owner authorization.
 
 ## Development workflow — Recovery-first initiative concluded
 
-**2026-12-14 · Decision confirmed by the owner and ChatGPT.** Following the [assessment at 873e248](https://github.com/Eerosa48/GoldenCloverRecovery/commit/873e24872590dde66d57ef414f59a866f5023426) and local pilot, retain native automatic compaction, permanent handoff procedures and the optional project recovery hook. The owner authorized publication of the eight files to `develop` for independent review. The website audit remains at Step 1.3.
+**2026-12-14 · Independent review complete.** The owner reported that ChatGPT independently reviewed and approved the recovery-first implementation at [`33ae70c`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/33ae70cca3b39b05cea9a82565c98bcb366d5b9e) on `develop`. This closes the initiative following the [assessment at 873e248](https://github.com/Eerosa48/GoldenCloverRecovery/commit/873e24872590dde66d57ef414f59a866f5023426) and local pilot. Native automatic compaction remains unchanged. Permanent milestone and handoff procedures apply independently of the optional recovery hook. Hook trust and live desktop delivery remain unverified and do not block project work.
 
 **Numerical monitoring is experimental and disabled.** Further development of context measurement, threshold notifications and unattended thread creation is deferred indefinitely. Use documented milestones, prepare a concise handoff when changing threads and recommend a fresh thread between major phases. The owner controls transitions. The [guide](CONTEXT_MANAGEMENT.md) covers the evidence, tests, trust, enablement, disablement and rollback. The [changelog](../CHANGELOG.md) records the decision.
 
@@ -20,15 +22,24 @@ Final validation covered the eight intended paths, PowerShell syntax, script has
 
 **Milestone handoff.** Continue in the existing local project on `develop`. Read the [contributor instructions](../AGENTS.md) and required documents, verify HEAD and any local changes, and report outstanding approvals. No additional Phase 1 work is authorized.
 
-## Phase 1 — Website, asset and content review
+## Phase 1 — Website and business audit
 
 | Completed step | Results recorded on 2026-12-14 |
 |---|---|
 | [1.1 Website technical audit](WEBSITE_AUDIT.md) | All 80 local references resolved. Twelve booking links lead to one MassageBook list. Four pages showed 48 px horizontal overflow at 900 and 1,024 CSS px. Without scripts the mobile menu stayed closed and 62 reveal targets remained transparent under normal motion settings. Booking text contrast measured 2.59 to 1. |
 | [1.2 Branding and asset inventory](ASSET_INVENTORY.md) | Cataloged all 36 files, including 19 images and ten fonts. The 5,001 × 5,001 Instagram PNG occupies 1,335,709 bytes for a 36–40 px display. All five CSS faces declare 800 while the files report 400 or 700. All ten credited filenames resolve. Reuse rights remain unverified. |
 | [1.3 Content and service inventory](CONTENT_INVENTORY.md) | Mapped the five pages, four service categories, repeated business facts, calls to action, credits, policy gaps and claims requiring review. Local pages publish no prices and only the IV service gives a typical duration. Provider-side details remain unknown. |
+| [1.4 Business operations and workflows](BUSINESS_OPERATIONS.md) | Consolidated the seven areas assessed by the owner and ChatGPT. The owner confirmed the published business information, all four active service categories and mobile IV availability. The assessment separates current practice, uncertainty, desired workflows, recommendations, deferrals and exclusions. |
 
-### Verification and limits
+### Step 1.4 — Documentation checks and remaining questions
+
+Codex verified the clean starting revision `33ae70c` against GitHub and checked the assessment, this status file and the [changelog](../CHANGELOG.md). All seven categories were reviewed against the owner's findings. Markdown rendering, table structure, local links, decision and requirement references, and whitespace checks passed. Review of the additions found no credentials, private records or exports. All 36 production files matched `origin/main` apart from the three previously documented line-ending differences. This step involved no application build, live site testing, provider access or configuration changes.
+
+- **Current operations.** Confirm mobile massage availability, social booking requests, MassageBook approval settings, calendar synchronization, actual payment methods and devices, and use of QuickBooks or spreadsheets.
+- **Scope and authority.** Review native booking against MassageBook continuity, guest and new-account approval even after prepayment, gift entitlements, digital storefront scope and the future priority of self-service and accounting. The owner prefers one shared administrator account. ChatGPT recommended evaluating individual identities with equivalent authority and a shared workspace. Authentication remains undecided.
+- **Feasibility.** Later assessments must check provider capabilities and permissions, subscription and usage costs, data flows, consent, retention, professional obligations, backups and recovery. The assessment changes no requirements, architecture, provider selections or release commitments. D14–D18 remain open.
+
+### Website review checks and limits — Steps 1.1–1.3
 
 Codex compared production files with `origin/main`, parsed local links and fragments, syntax-checked all four inline scripts, decoded the images, checked font metadata and matched the inventory against Git file sizes and credits. Local Chrome 159 tests covered five pages at 14 widths from 320 to 1,440 CSS px, menu and anchor behavior, blocked scripts and reduced motion. Markdown rendering, local source references and table structure were checked. [CHANGELOG.md](../CHANGELOG.md) records this documentation work.
 
@@ -36,7 +47,7 @@ The local browser tests blocked external frames and requests. Actual Apple devic
 
 ### Questions for owner review
 
-- Which services, appointment days, locations, contact channels, staff designations and published facts are current? Where should customers see prices, durations, eligibility and policies?
+- Which prices and durations should be visible, and where should customers see eligibility and policies? How should pending appointments, selective deposits and declined prepaid requests be handled?
 - Which logo and photography originals, releases, credits and webfont permissions are available? Which visual characteristics should carry forward? No final design has been approved.
 - Who will review therapeutic outcomes, prenatal positioning and safety language, IV claims and combined treatment descriptions? Which third-party embeds and communication channels are suitable under D16?
 - Which legacy URLs and booking expectations need additional checks against actual customer workflows? Decisions D14–D18 remain open. The audit recommendations have not been implemented.
@@ -123,9 +134,8 @@ The business owner has yet to approve the asset selection, palette, typography, 
 
 ## Recommended next steps
 
-1. Have ChatGPT independently review the published recovery revision on `develop`. If the owner wants the reminder enabled, follow the [trust and manual checks](CONTEXT_MANAGEMENT.md) for manual and natural compaction, then verify the disabled fallback. The milestone workflow requires no hook.
-2. Have ChatGPT independently review the three website audit reports on `develop`. Ask the business owner to check the public facts, priorities, asset permissions and review responsibilities above.
-3. Await explicit owner authorization before further Phase 1 work. The remaining [roadmap](ROADMAP.md) topics include business workflows, subscriptions, provider capabilities, costs and data/privacy needs. No implementation or migration has been authorized.
+1. Have ChatGPT independently review the published [business operations assessment](BUSINESS_OPERATIONS.md) on `develop` alongside the three website audit reports. Ask the owners to confirm the remaining uncertainties and review responsibilities.
+2. Await explicit owner authorization for Step 1.5. Remaining Phase 1 [roadmap](ROADMAP.md) topics include subscriptions, provider capabilities, costs and data/privacy needs. No implementation or migration has been authorized.
 
 ## Update convention
 
