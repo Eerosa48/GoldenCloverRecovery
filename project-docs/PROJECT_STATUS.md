@@ -1,10 +1,10 @@
 # Project status
 
-Last updated 2026-12-15 · **Phase 1 audit in progress — Steps 1.1–1.5 complete**
+Last updated 2026-12-15 · **Phase 1 audit in progress — Step 1.6 research complete, independent review pending**
 
 **Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`.
 
-**Current milestone.** Step 1.5 is complete for the owner-reported [systems, subscriptions and cost baseline](BUSINESS_OPERATIONS.md). Work began on clean `develop` at published revision [`727e1fd`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/727e1fd498b41078264973d6a7c8e0314625b957). The owner authorized committing and publishing the eight Step 1.5 documents to `develop` for ChatGPT's independent review. Step 1.6 has not started and requires further owner authorization after review.
+**Current milestone.** The owner reported ChatGPT's independent review and approval of Step 1.5 at [`5ef5dfc`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/5ef5dfc473408fa4dacd3796dbde44bbdf670f75). Step 1.6 began on clean `develop` at that published revision. The owner authorized publication of the [MassageBook investigation](MASSAGEBOOK_INTEGRATION.md) and three related documentation updates to `develop` for ChatGPT's independent review. Recommendations remain proposals. Further work requires separate owner authorization.
 
 ## Development workflow — Recovery-first initiative concluded
 
@@ -31,6 +31,17 @@ Final validation covered the eight intended paths, PowerShell syntax, script has
 | [1.3 Content and service inventory](CONTENT_INVENTORY.md) | Mapped the five pages, four service categories, repeated business facts, calls to action, credits, policy gaps and claims requiring review. Local pages publish no prices and only the IV service gives a typical duration. Provider-side details remain unknown. |
 | [1.4 Business operations and workflows](BUSINESS_OPERATIONS.md) | Consolidated the seven areas assessed by the owner and ChatGPT. The owner confirmed the published business information, all four active service categories and mobile IV availability. The assessment separates current practice, uncertainty, desired workflows, recommendations, deferrals and exclusions. |
 | [1.5 Existing systems, subscriptions and cost baseline](BUSINESS_OPERATIONS.md) | Recorded the owner's current tools, expense categories and communication preferences. Corrected the inventory workflow and documented the free-first policy and approved brand direction. |
+| [1.6 MassageBook integration investigation](MASSAGEBOOK_INTEGRATION.md) | Compared four approaches, Practice plan features, costs, operational constraints, privacy, portability and fallback options using official public sources. Account settings and live behavior remain unverified. |
+
+### Step 1.6 — 2026-12-15
+
+- **Proposal for review.** Keep MassageBook authoritative under D07 and R04. Preserve the existing service list and consider provider-issued links by service and duration. Verify new-client fee attribution for each new route before publication. No additional fixed monthly website cost was identified for this option. Evaluate the optional embedded scheduler separately for mobile accessibility and privacy.
+- **Main constraint.** The documented direct booking and email request modes are mutually exclusive. Selective approval of guests and new accounts before confirmation, including prepaid bookings, remains unverified. Direct booking normally requires a MassageBook account. The review found no public documentation establishing a booking API, single sign-on or webhooks for this website.
+- **Still open.** Confirm private account settings, referral channels, default processor, cancellation and deposit behavior, calendar options, intake and reminder rules. Clarify conflicting published processing rates, developer permissions and export coverage with MassageBook before relying on them. D14–D18 remain open.
+
+**Scope.** The [assessment](MASSAGEBOOK_INTEGRATION.md) includes dated source links, an owner checklist and a proposed test plan. The [operating baseline](BUSINESS_OPERATIONS.md) and [changelog](../CHANGELOG.md) point to it. No provider account, customer record, payment, live booking or configuration was accessed or changed.
+
+**Verification.** Codex matched the citations to 71 official sources reviewed on 2026-12-15. The four Markdown files passed rendering, table, local link, reference and whitespace checks. Review found no private records, exact subscription expenses or credentials. All 12 booking links and the separate review frame were confirmed in local HTML. All 36 production files matched `origin/main` apart from three known Windows line-ending differences. Application build and type checks do not apply. Live booking, payment, calendar and widget behavior remain untested.
 
 ### Step 1.5 — 2026-12-15
 
@@ -125,7 +136,7 @@ The review found no blocking conflict between approved decisions. The owner conf
 | Area | Finding or concern | Codex recommendation for review |
 |---|---|---|
 | Release scope | [R05 and R11](REQUIREMENTS.md) cover critical checkout and admin planning. The roadmap allows a separately approved informational release and anticipates a Phase 8 dashboard. | Define acceptance criteria by release and identify which tasks justify custom administration. |
-| Booking, payments and privacy | Provider capabilities, costs and contracts remain unverified. Duplicate calendars, payment retries and sensitive information reaching embeds or communications could affect customers. | Map data flows, including reviews and maps. Validate provider limits, permissions, costs and migration options. Test failures and refunds in sandbox. |
+| Booking, payments and privacy | Public MassageBook documentation covers links, a scheduler and several provider workflows. Account permissions, actual charges and contract coverage remain unverified. Duplicate calendars, payment retries and sensitive disclosures remain risks. | Map data flows, including reviews and maps. Validate provider limits, permissions, costs and migration options. Test failures and refunds in sandbox. |
 | Accessibility and reliability | 19 of 29 image elements lack an `alt` attribute. The reviews frame lacks a title. Booking button contrast measured 2.59:1. Mobile navigation and 62 initially hidden elements depend on JavaScript under default motion settings. | Test against the WCAG 2.2 AA target, including keyboard access, contrast, device layouts and script failure. |
 | Content, performance and migration | Branding and service claims need review. Repeated markup can drift. One social icon is 1.34 MB. The site lacks canonical links, meta descriptions and a sitemap. | Verify reuse rights and claims, set measurable performance goals and inventory existing routes and anchors before migration. |
 | Public source and recovery | Source archives passed verification. Repository safeguards and a tested independent recovery process remain outstanding. | Review ignore rules and placeholder configuration at authorized setup. Define recovery objectives and test a restore under D17. |
@@ -144,9 +155,9 @@ The business owner has yet to approve the asset selection, palette, typography, 
 
 ## Recommended next steps
 
-1. Have ChatGPT independently review the published Step 1.5 revision on `develop`, including the inventory correction, cost policy, brand direction and unchanged production files. Await further owner authorization after that review.
-2. After separate authorization, begin **Step 1.6 — MassageBook integration investigation** with current official documentation. Compare Practice plan support for links, embeds and any permitted APIs. Distinguish documented capabilities from account settings and unknowns.
-3. Check how each option would preserve one authoritative calendar, prevent conflicting bookings, handle approvals and prepayments, and keep intake and saved methods with approved providers. Identify costs, data exposure, export limits and a fallback that preserves the existing booking link. No provider, implementation or migration decision has been made by this assessment.
+1. Have ChatGPT independently review the published Step 1.6 revision on `develop`, including booking continuity, referral fees, approval requirements and unchanged production files. Await further owner authorization after review. Step 1.7 has not started.
+2. Review the [six owner checks](MASSAGEBOOK_INTEGRATION.md#owner-verification-checklist) privately. Prioritize which channels can confirm appointments, when clients pay and which processor handles each operation. Keep private records outside Git.
+3. Resolve the approval requirement before choosing a booking path. Seek written provider clarification of any gaps with owner authorization. No integration, spending or migration decision has been made.
 
 ## Update convention
 

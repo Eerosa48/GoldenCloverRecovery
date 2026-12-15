@@ -14,7 +14,7 @@ The following reflects the business owner's account as of 2026-12-15. It identif
 
 | System or expense | Current use | Cost baseline |
 |---|---|---|
-| MassageBook Practice | Central appointment management, intake forms and most advance payments | Existing paid plan. Confirm which integration options, if any, the plan includes. |
+| MassageBook Practice | Central appointment management, intake forms and most advance payments | Existing paid plan. The [Step 1.6 assessment](MASSAGEBOOK_INTEGRATION.md) separates published website integration features from settings and fees requiring verification. |
 | Square | Primarily card processing and management of the existing domain registration | The owner reports no paid Square software subscription. Transaction processing fees apply. Account for domain renewal separately. |
 | Website hosting | GitHub Pages publishes the existing site, as recorded in the [architecture](ARCHITECTURE.md). | Domain registration and hosting are separate. No change to either is planned in this assessment. |
 | Google services | Google Calendar is the preferred calendar view. Current synchronization is unverified. | No paid Google subscription. |
@@ -184,11 +184,11 @@ These tensions remain open. The [approved direction](PROJECT_OVERVIEW.md) and [r
 
 ## Evidence still needed
 
-The baseline records current use. Provider comparisons, plan entitlements, cost estimates for changes, compliance determinations and technical trials remain for later authorized assessments.
+The baseline records current use. The [MassageBook assessment](MASSAGEBOOK_INTEGRATION.md) compares published options with the owner's goals. It remains unclear whether the business can require approval for guests and new accounts, including prepaid visits, while preserving direct booking for returning clients across all channels.
 
 - **Business and provider review.** Confirm uncertain practices above, account permissions, supported workflows, synchronization limits, export options and responsibility for each record. Distinguish an advertised feature from one available on the business's plan.
 - **Costs and continuity.** Apply the [paid service review](PROJECT_OVERVIEW.md) to potential changes, including processing and messaging fees, support and fallback options if an integration fails.
 - **Privacy and professional review.** Under D16, assess data flows, contracts, consent, retention, access, deletion, clinical responsibilities and commerce obligations with appropriate reviewers. Include third-party embeds, notifications and analytics. Keep private evidence outside the public repository.
 - **Technical feasibility and recovery.** Check the [architecture assumptions](ARCHITECTURE.md), authentication needs, provider boundaries and portability under D14 and D18. Identify safe ways to verify concurrent bookings, payment retries, gift redemption and suspension using synthetic data and sandbox environments. Under D17, confirm independent backups, export coverage, recovery targets and restore testing. Repository visibility remains a separate D15 decision after safe migration.
 
-The next proposed investigation is [Step 1.6 — MassageBook integration](ROADMAP.md). It requires separate owner authorization.
+Keep MassageBook as the single booking calendar under D07. The proposed service links and optional scheduler review do not change current operations or authorize implementation.
