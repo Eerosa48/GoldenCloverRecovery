@@ -23,5 +23,6 @@ Steps 1.1–1.4 cover the website, assets, content and business workflows. See [
 
 - **1.5 — Existing systems, subscriptions and cost baseline.** Record current tools, plan and expense categories, existing workflows and open questions in [business operations](BUSINESS_OPERATIONS.md). Apply the [free-first spending policy](PROJECT_OVERVIEW.md). Keep billing details private.
 - **1.6 — MassageBook integration investigation.** After authorization, compare the current booking path with documented integration options available to the Practice plan. Identify limitations, added costs, privacy implications and a fallback that preserves booking continuity. Record what still needs account confirmation. Provider selection and implementation require separate decisions.
+- **1.7 — Square integration investigation.** Compare [payment, digital storefront and management options](SQUARE_INTEGRATION.md), including service eligibility, costs, privacy and [MassageBook interoperability](MASSAGEBOOK_INTEGRATION.md#square-interoperability-supplement). Retain MassageBook as the booking authority. Treat Square Appointments as a future comparison only.
 
 The wider Phase 1 exit gate still includes provider capabilities, data flows and privacy needs.

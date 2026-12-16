@@ -65,6 +65,8 @@ The [free-first policy](PROJECT_OVERVIEW.md) applies to development and ongoing 
 
 **Reported or unverified.** The owner has a Square reader. Earlier reports mentioned accepting cards directly on an iPhone and using Apple Pay. PayPal use is unconfirmed and Google Pay is believed to be unused. Verify how payments are reconciled, which processor handles MassageBook transactions and whether any other system may use a saved method.
 
+**Step 1.7 review.** The [Square assessment](SQUARE_INTEGRATION.md) separates supported payment routes from the owner's settings. Check [service eligibility](SQUARE_INTEGRATION.md#service-eligibility-and-privacy) privately before relying on remote collection for IV or combined services. The [MassageBook supplement](MASSAGEBOOK_INTEGRATION.md#square-interoperability-supplement) covers contactless checkout, the effect of gift purchases on new-client rules and the risk of duplicating gift balances. All six earlier account questions remain open.
+
 **Owner goals**
 
 - Accept payments before or after visits, including payment in advance when booking. Support invoices, payment requests, deposits, outstanding balances and optional tips at checkout or after the appointment.

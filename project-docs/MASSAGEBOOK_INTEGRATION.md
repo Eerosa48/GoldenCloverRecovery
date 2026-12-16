@@ -142,6 +142,30 @@ First establish whether a supported interface could meet the approval and privac
 
 If access or approval rules cannot meet the business need, compare migration options against retained referrals, disruption, monthly and transaction costs, support and exit rights. Inventory future bookings, availability, client permissions, consents, prepaid balances, series, certificates, refunds and outstanding fees. Confirm lawful export and retention, rehearse an encrypted restore and reconcile totals before any cutover. Do not assume transferable accounts, cards, forms or signatures. Plan for reauthorization or fresh consent where needed. Require one active booking system, a reconciled rollback path and explicit approval before switching or cancelling.
 
+## Square interoperability supplement
+
+**Step 1.7 · Official sources reviewed 2026-12-15.** The [Square assessment](SQUARE_INTEGRATION.md) covers costs and responsibilities. Review [Square’s restrictions on remote payments](SQUARE_INTEGRATION.md#service-eligibility-and-privacy) for IV and combined services before relying on any Square prepayment, including through MassageBook referrals. Applicability is unverified. All six [owner checks](#owner-verification-checklist) below remain open.
+
+### Taking a contactless payment in person
+
+[MassageBook Manager](https://support.massagebook.com/hc/en-us/articles/29407956874381--Taking-Payments-with-Tap-to-Pay-Mobile) supports Tap to Pay on compatible iPhones and Android phones. MassageBook Pay users enable it in Manager and must meet the processor's device requirements. The documented Square path enables Tap to Pay on iPhone in Square Point of Sale first, then offers it during Manager checkout. The guide excludes tablets as contactless readers. It does not establish the same Square setup on Android. Confirm the device, checkout app, payment route and default processor privately. An iPhone payment alone does not identify the processor or prove the sale was recorded in both systems.
+
+### A gift purchaser can be new to treatment
+
+An [online certificate purchase](https://support.massagebook.com/hc/en-us/articles/18572065490445-Purchasing-a-Gift-Certificate-Online-as-a-Client) belongs to the purchaser. MassageBook [creates a client record](https://support.massagebook.com/hc/en-us/articles/18572058702605-Adding-a-Client) if needed. When the purchaser later books with the same email at that business, [booking rules](https://support.massagebook.com/hc/en-us/articles/18572010910477-Understanding-Online-Booking-Rules) classify that person as existing, even with no prior visit. Buying for someone else does not confer that status on the recipient.
+
+**Implication for approval and deposits.** A first-time visitor who previously bought a gift could qualify for existing-client booking and avoid a [new-client deposit](https://support.massagebook.com/hc/en-us/articles/18571970003981-Activating-Prepayment-Deposit-and-Card-on-File-Requirements) if existing clients have lighter rules. A new GCR account could also match that record. The staff-assisted option above would miss this case. Verify first-visit and approval status separately from email matching, gift ownership and intake completion. Ask MassageBook whether rules can use a completed visit or staff approval across channels. Until verified, do not promise automatic enforcement.
+
+### A Square eGift code can be recorded manually
+
+[MassageBook’s instructions](https://support.massagebook.com/hc/en-us/articles/18571900629261-How-to-record-Square-eGift-Card-codes-in-MassageBook) require a Practice or Clinic subscription or trial. They describe a manual entry for a gift originally sold through Square, separate from [using a Square gift card at checkout](https://support.massagebook.com/hc/en-us/articles/18572197051405-Can-I-Use-my-Square-Devices-Cards-on-File-and-Gift-Cards-with-MassageBook).
+
+1. The business identifies or creates the purchaser's MassageBook record and applies matching store credit to fund a unique certificate with the same code and amount. The register records a zero balance due. MassageBook says this avoids new earned income in its sales report.
+2. The holder can redeem the certificate during online booking or staff checkout. Anyone with the code can use it. MassageBook's code controls apply within that business.
+3. After redemption, the guide directs staff to clear the corresponding balance in Square POS and record a reason. [Square’s balance guide](https://squareup.com/help/us/en/article/8405-check-gift-card-balances) explains that clearing removes the remaining value. The guides describe no automatic cross-system debit or reservation.
+
+**Risk and proposed controls.** Between entry and clearing, the same value may be spendable twice. Clearing an entire card after partial use could also erase valid value. Neither partial use nor subsequent top-ups, refunds, cancellations or disputes are resolved by these instructions. Avoid routine duplication. If an exception is later approved, verify remaining value before acceptance, assign one operator, reconcile both records and outstanding liability promptly, and retain restricted transaction references outside Git. Stop on any mismatch or partial balance and obtain provider guidance before clearing it. A reconciliation after the fact cannot prevent simultaneous use. Keep codes out of messages, logs and website data.
+
 ## Owner verification checklist
 
 Review settings only when convenient. A short description is sufficient. Keep customer records, screenshots, credentials, codes and billing details private.
@@ -153,4 +177,4 @@ Review settings only when convenient. A short description is sufficient. Keep cu
 5. **Forms and messages.** Which services trigger intake, signatures and reminders? Who checks completion, and where do replies go?
 6. **Website and operations.** Which booking widgets and individual links are available? Are gift certificates, series or promotions active? Who needs administrative access and which report or export options are visible?
 
-This is a research handoff. Recommendations, account changes, testing, implementation and Step 1.7 require further owner authorization.
+The owner reported ChatGPT’s independent approval of the Step 1.6 research at `7165bdf`. The Step 1.7 supplement is documentation only. Account changes, testing and implementation require separate owner approval.
