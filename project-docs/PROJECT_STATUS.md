@@ -1,10 +1,10 @@
 # Project status
 
-Last updated 2026-12-15 · **Phase 1 audit in progress — Step 1.7 research complete, independent review pending**
+Last updated 2026-12-15 · **Phase 1 audit in progress — Step 1.8 public research complete, independent review pending**
 
 **Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`.
 
-**Current milestone.** The owner reported ChatGPT's independent review and approval of the original Step 1.6 assessment at [`7165bdf`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/7165bdfbbe3ff2409c0bbfff054b7cabe5f438b1). Step 1.7 began on clean `develop` at that published revision. The owner authorized publication of the six Step 1.7 documentation changes to `develop` for ChatGPT's independent review. The [Square assessment](SQUARE_INTEGRATION.md) and [MassageBook supplement](MASSAGEBOOK_INTEGRATION.md#square-interoperability-supplement) make recommendations only. Implementation, provider changes and Step 1.8 remain unauthorized.
+**Current milestone.** The owner reported ChatGPT's independent review and approval of Step 1.7 at [`1285b30`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/1285b30d27956ded4ebcaa154338ccdfc11cee63). Step 1.8 began on clean `develop` at that revision, matching GitHub. The owner authorized publication of the [assessment](ADDITIONAL_CAPABILITIES.md), both provider supplements and four related documentation updates to `develop` for ChatGPT’s independent review. All recommendations remain proposals.
 
 ## Development workflow — Recovery-first initiative concluded
 
@@ -33,8 +33,22 @@ Final validation covered the eight intended paths, PowerShell syntax, script has
 | [1.5 Existing systems, subscriptions and cost baseline](BUSINESS_OPERATIONS.md) | Recorded the owner's current tools, expense categories and communication preferences. Corrected the inventory workflow and documented the free-first policy and approved brand direction. |
 | [1.6 MassageBook integration investigation](MASSAGEBOOK_INTEGRATION.md) | Compared four approaches, Practice plan features, costs, operational constraints, privacy, portability and fallback options using official public sources. Account settings and live behavior remain unverified. |
 | [1.7 Square integration investigation](SQUARE_INTEGRATION.md) | Compared U.S. payment and gift routes, appointment interoperability, administration, fees, privacy, technical controls, recovery and long-term booking alternatives. The six Step 1.6 account questions remain open. |
+| [1.8 Additional business capabilities](ADDITIONAL_CAPABILITIES.md) | Compared six business areas and documented provider limits, costs, risks, priorities, proposed phases and outstanding checks. Account and live workflow validation remain open. |
+
+### Step 1.8 — 2026-12-15
+
+- **Proposal.** Keep MassageBook authoritative for appointments, intake and booking notices. Use Square for permitted commerce. Preserve direct Gmail and phone replies. Evaluate private manual supply and financial records, weekly reconciliation and free search tools before custom integrations.
+- **Continuity.** [Staff-scheduled appointments](MASSAGEBOOK_INTEGRATION.md#optional-prepayment-and-staff-bookings) can still allow later client payment. Confirm effective restrictions by service, client and channel. [Square directories, partner gift sales and shared links](SQUARE_INTEGRATION.md#external-sales-and-checkout-choices) need separate suspension checks. Keep the Web Payments SDK and hosted checkout in the comparison.
+- **Risks.** Verify permitted collection for IV and combined services, consent, message routing, account linking, deletion effects, external sales and recovery. A shared workspace with separate administrator identities remains an option. No checkout or authentication design has been selected. D14–D18 remain open.
+- **Open questions.** The six original MassageBook questions and four consolidated follow-ups remain unresolved. The [private checklist](ADDITIONAL_CAPABILITIES.md#private-verification) provisionally groups the published topics without assuming the exact wording of the four follow-ups or any answers.
+
+The [operating baseline](BUSINESS_OPERATIONS.md), [roadmap](ROADMAP.md) and [changelog](../CHANGELOG.md) point to the findings. Research used public sources only. No private records, provider accounts, credentials, live tests, configuration changes or service activations were involved.
+
+**Verification.** Codex checked 113 distinct official source URLs cited in the assessment and supplements on 2026-12-15. The seven Markdown files passed rendering, table, local link, reference and whitespace checks. The original provider question lists are unchanged. Review found no private records, actual expenses or credentials. The 36 production files match `origin/main` after accounting for the three known Windows line-ending differences. Application build and type checks do not apply. Account settings, device behavior, provider permissions, compliance and live workflows remain unverified.
 
 ### Step 1.7 — 2026-12-15
+
+The owner reported ChatGPT's independent review and approval of Step 1.6 at [`7165bdf`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/7165bdfbbe3ff2409c0bbfff054b7cabe5f438b1). Step 1.7 began on clean `develop` at that revision. The following record predates the Step 1.8 supplements.
 
 - **Priority for review.** Square restricts card-not-present payments for services involving prescription-required products. Verify the actual IV and combo offerings privately with qualified reviewers and confirm permitted payment routes with the processor. Check whether Square processes any MassageBook prepayments, including referrals. Applicability to this business remains unknown.
 - **Proposal only.** Keep MassageBook as the single calendar under D07. Evaluate hosted Square links, invoices and monetary eGifts for eligible sales. An initial catalog could meet the $0 additional fixed monthly target, subject to account and operating limits. Processing, loading, messaging and optional plan fees are distinct. Custom checkout, subscriptions, service entitlements and booking migration have no release commitment.
@@ -167,9 +181,9 @@ The business owner has yet to approve the asset selection, palette, typography, 
 
 ## Recommended next steps
 
-1. Have ChatGPT independently review the published Step 1.7 revision on `develop`, including the MassageBook supplement.
-2. Review the [Square questions](SQUARE_INTEGRATION.md#private-owner-verification) alongside the [six outstanding MassageBook checks](MASSAGEBOOK_INTEGRATION.md#owner-verification-checklist) privately. Prioritize service eligibility, prepayment routes and current processor settings. Keep private evidence outside Git.
-3. Await further owner authorization after independent review. Obtain approval before seeking written provider or professional clarification. Step 1.8 has not started.
+1. Have ChatGPT independently review the published [Step 1.8 assessment](ADDITIONAL_CAPABILITIES.md) and both provider supplements on `develop`. Prioritize service eligibility, payment exposure and suspension coverage.
+2. Use the [private checklist](ADDITIONAL_CAPABILITIES.md#private-verification) to track unresolved questions. Keep private evidence outside Git.
+3. Await further owner authorization after independent review. Provider contact, account checks, tests and implementation remain outside scope. Step 1.9 has not started.
 
 ## Update convention
 

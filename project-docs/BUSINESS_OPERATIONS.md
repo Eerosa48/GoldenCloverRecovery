@@ -186,6 +186,8 @@ These tensions remain open. The [approved direction](PROJECT_OVERVIEW.md) and [r
 
 ## Evidence still needed
 
+The [Step 1.8 assessment](ADDITIONAL_CAPABILITIES.md) compares existing tools and future options for sections D–G, including local search visibility, automation and emergency controls. Its [private verification list](ADDITIONAL_CAPABILITIES.md#private-verification) groups unresolved checks across the assessments. These proposals leave the current practices and owner goals above unchanged.
+
 The baseline records current use. The [MassageBook assessment](MASSAGEBOOK_INTEGRATION.md) compares published options with the owner's goals. It remains unclear whether the business can require approval for guests and new accounts, including prepaid visits, while preserving direct booking for returning clients across all channels.
 
 - **Business and provider review.** Confirm uncertain practices above, account permissions, supported workflows, synchronization limits, export options and responsibility for each record. Distinguish an advertised feature from one available on the business's plan.
