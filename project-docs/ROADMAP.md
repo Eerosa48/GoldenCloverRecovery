@@ -29,4 +29,10 @@ Steps 1.1–1.4 cover the website, assets, content and business workflows. See [
 - **1.10 — Requirements and acceptance criteria.** Mapped [24 areas](REQUIREMENTS.md#coverage-map) to evidence, priorities, dependencies and proposed checks, including [independent feature management](REQUIREMENTS.md#independent-feature-management). The owner reported ChatGPT’s independent approval of `452af6a`.
 - **1.11 — Final audit review and approval.** Complete. Reconciled guest checkout, conditional cart-to-gift conversion and emergency suspension during restoration. The owner approved the planning baseline and chose the informational site first under [D22](DECISIONS.md#phase-1-closure).
 
-Phase 2 has not started. Await ChatGPT’s independent closure review and further owner authorization. D14–D18 remain pending.
+## Phase 2 — Architecture and configuration
+
+The owner reported ChatGPT’s independent approval of Phase 1 closure at `20a124b` and authorized Step 2.1.
+
+- **2.1 — Core website architecture.** [Proposal prepared for review](ARCHITECTURE.md). All 31 core items map to responsibilities, dependencies and verification. D14–D18 remain pending.
+- **Earliest design review.** Once the owners agree on the [design handoff](DESIGN_SYSTEM.md#design-handoff), request separate authorization to compare the three Phase 3 directions. Visual exploration can precede application setup.
+- **Remaining architecture review.** Resolve [decisions in order of need](ARCHITECTURE.md#decision-timing), including protected previews, hosting, cost and the migration and recovery outline. Further work requires owner authorization.

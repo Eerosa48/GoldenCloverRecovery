@@ -1,10 +1,12 @@
 # Project status
 
-Last updated 2026-12-17 · **Phase 1 complete and owner-approved · Independent closure review pending**
+Last updated 2026-12-17 · **Phase 2 · Step 2.1 proposal ready for independent review**
 
 **Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`.
 
-**Current milestone.** The owner reported ChatGPT’s independent approval of [Step 1.10 at `452af6a`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/452af6a9133d6b9d2a70abd836be3e1feba8bb35). [D22](DECISIONS.md#phase-1-closure) records the approved planning baseline and informational scope. [Phase 2 handoff](#phase-2-handoff) prepared. No Phase 2 work has begun.
+**Phase 1 is complete.** The owner reported ChatGPT’s independent approval of [the closure at `20a124b`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/20a124b16d3068e96ad6ae92c3b8019778ff817b). [D22](DECISIONS.md#phase-1-closure) records the approved planning baseline and informational scope.
+
+**Current milestone.** The owner authorized Phase 2, Step 2.1 for planning and documentation. The [architecture proposal](ARCHITECTURE.md) and [design handoff](DESIGN_SYSTEM.md#design-handoff) await review. See [checks and next steps](#phase-2-handoff). No setup, implementation or design exploration has begun.
 
 ## Development workflow — Recovery-first initiative concluded
 
@@ -35,7 +37,7 @@ Final validation covered the eight intended paths, PowerShell syntax, script has
 | [1.7 Square integration investigation](SQUARE_INTEGRATION.md) | Compared U.S. payment and gift routes, appointment interoperability, administration, fees, privacy, technical controls, recovery and long-term booking alternatives. Step 1.9 updates the operational baseline. |
 | [1.8 Additional business capabilities](ADDITIONAL_CAPABILITIES.md) | Compared six business areas and documented provider limits, costs, risks, priorities, proposed phases and outstanding checks. Account and live workflow validation remain open. |
 | [1.9 Data, security and privacy](DATA_SECURITY_PRIVACY.md) | Reconciled six owner answers and public menu observations. Mapped records, provider boundaries, release checks, incident response, recovery and eleven prioritized risks. |
-| [1.10 Requirements and acceptance criteria](REQUIREMENTS.md#coverage-map) | Completed the coverage map and proposed checks, including D21. Independently reviewed and approved at `452af6a`. |
+| [1.10 Requirements and acceptance criteria](REQUIREMENTS.md#coverage-map) | Completed the coverage map and proposed checks, including D21. Independently reviewed and approved at [`452af6a`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/452af6a9133d6b9d2a70abd836be3e1feba8bb35). |
 | [1.11 Final audit review and approval](DECISIONS.md#phase-1-closure) | Reviewed Steps 1.1–1.10 against the Phase 1 exit criteria. No material blocker to architecture planning remains. |
 
 ### Step 1.11 — 2026-12-17
@@ -201,21 +203,22 @@ The review found no blocking conflict between approved decisions. The owner conf
 
 The [audit record](#phase-1--website-and-business-audit) is complete. Follow the [free-first, static-first direction](#approved-direction-and-collaboration) and D21. Keep `main:/docs`, hosting and DNS unchanged. Start with the five public pages, legacy URLs, accessible navigation, direct contact and the existing MassageBook link with both attribution parameters. Keep map, location fields and reviews independently controllable. No new checkout, login, database or dashboard is needed for this scope.
 
-### Recommended sequence after authorization
+### Step 2.1 — 2026-12-17
 
-1. **First assignment · Architecture proposal only.** Map the 31 core items to public routes, approved content fields, shared Astro components, centralized CSS tokens and feature dependencies. Identify private boundaries, safe defaults and how to preview or omit a feature. Use the map and reviews to illustrate independent failure and recovery. Compare simple native options before proposing dependencies.
-2. **Prepare for design.** Once page responsibilities, component states, responsive constraints and accessibility checks are agreed, seek authorization for the [Phase 3 comparison](DESIGN_SYSTEM.md#how-to-compare-the-options). Use the owner-held references privately. Future commerce and identity choices need not delay visual exploration.
-3. **Complete the architecture review.** Evaluate protected previews, Cloudflare hosting options, cost, verification and migration with rollback and recovery. Record trade-offs and obtain approval before setup or implementation.
+- **Proposal.** Mapped [31 core items](ARCHITECTURE.md#core-traceability) to pages, reusable components, typed public records, design tokens, feature controls and operating procedures. The [roadmap](ROADMAP.md#phase-2--architecture-and-configuration) separates visual exploration from application setup.
+- **Verification.** Started with clean `develop` matching GitHub at `20a124b`. Verified all core links and methods. The 73 detailed requirements, 146 proposed cases and decision statuses are unchanged. Checked Markdown rendering, internal references, privacy and documentation-only scope. The 36 production files match `origin/main` at `fa105ea` under Git line-ending handling. No application build or type checks apply. Host routing, device behavior and provider workflows remain untested.
+- **Review boundary.** No planning blocker identified. Detailed architecture and design choices remain proposals. Step 2.2 and Phase 3 have not begun.
 
 ### Pending decisions requiring owner approval
 
+- **For visual exploration.** Agree on the representative pages, content examples, component states and responsive accessibility checks in the design handoff. Keep reference screenshots private. Request separate Phase 3 authorization once those inputs are accepted.
 - **Before affected previews or publication.** Review asset rights, claims, public fields, permitted handoffs and disclosures under D16. Address the [private operational questions](DATA_SECURITY_PRIVACY.md#owner-questions) separately. Resolve D18 hosting details before setup and D17 backup, off-site storage, export and restore objectives before reliance. Require design sign-off and separate release approval.
 - **Before expanding functionality.** Evaluate the need for Supabase under D14 only if application data or authentication is justified. Verify D16 contracts, privacy and service eligibility, D17 provider recovery and D18 booking, payments, catalog, communications and administrative identity choices for each proposed change.
 - **After safe migration.** Reconsider repository visibility under D15. Keep the current public-repository safeguards in force.
 
 ### Recommended next steps
 
-Await ChatGPT’s independent review of the published closure and explicit owner authorization. For the transition, open a fresh thread in the same checkout at the owner’s discretion. Start read-only, reread [AGENTS.md](../AGENTS.md) and its required documents, verify the reviewed SHA, GitHub branches, working tree and production comparison, then confirm scope. Follow the [recovery procedure](CONTEXT_MANAGEMENT.md) even without the optional hook. No thread transition grants authority.
+Await ChatGPT’s independent Step 2.1 review and owner authorization. Prioritize the [visual comparison](DESIGN_SYSTEM.md#how-to-compare-the-options) once the design inputs are agreed. Complete the [remaining architecture review](ARCHITECTURE.md#decision-timing) before the affected work. At a phase transition, the owner can open a fresh thread in the same checkout. Start read-only, reread [AGENTS.md](../AGENTS.md) and its required documents, verify the reviewed SHA, GitHub branches, working tree and production comparison, then confirm scope. Follow the [recovery procedure](CONTEXT_MANAGEMENT.md) even without the optional hook. No thread transition grants authority.
 
 ## Update convention
 

@@ -18,6 +18,18 @@ Compare these options during [Phase 3](ROADMAP.md) using the same content and re
 | Refined Evolution | Develop richer relationships between the existing colors and complementary shades. Refine typography, layered surfaces and visual hierarchy. |
 | Contemporary Evolution | Explore larger changes to composition, type and interaction while retaining recognizable color relationships, branding and imagery. |
 
+## Design handoff
+
+**Step 2.1 proposal for owner review.** Agree on [page responsibilities](ARCHITECTURE.md#routes-and-booking), [shared components](ARCHITECTURE.md#component-responsibilities) and representative content before requesting Phase 3 authorization. Use the same approved or synthetic examples across the three directions. Keep provider displays simulated and owner-held references private.
+
+| Representative page | Customer task | Variations to compare |
+|---|---|---|
+| Home | Recognize the business, find a category and reach booking | Introduction with and without imagery, four category summaries, notice and reviews present or absent |
+| Services | Compare offerings and follow a named anchor to a booking action | Long titles, eligibility and location text, price and duration hidden separately, contact fallback |
+| Contact | Find hours and reach the business without a map | Long contact text, visible or withheld location, directions alone, map allowed or unavailable |
+
+Use About to check narrative text and image treatment and Credits to check attribution links. Reuse the header, mobile navigation, footer and action states throughout. Start with all optional features off. Repeat with one enabled, then shared dependencies, loading, failure and maintenance. Compare wrapping, focus and reading order at narrow and large widths, with enlarged text, reduced motion, keyboard and screen readers. Include Windows and both orientations on iPhone and iPad. Keep the [audited constraints](ARCHITECTURE.md#presentation-and-performance) fixed while varying tokens and composition.
+
 ## How to compare the options
 
 - **Recognition and consistency.** Carry the same visual language through public pages, booking, storefront, checkout and customer account screens where those features are approved and provider controls allow. Give the administrative dashboard a complementary appearance focused on readable information and efficient tasks. These examples add no release commitments.
