@@ -4,7 +4,7 @@ Phase 1 · Step 1.9 · 2026-12-16 · [Status](PROJECT_STATUS.md) · [Release gat
 
 ## Executive summary
 
-**Proposed starting point.** Publish approved information and preserve the existing MassageBook booking route. Customers can reach the service list without giving Golden Clover Recovery (GCR) a second copy of their identity, location, intake or card details. Keep booking, form verification, existing certificates and membership support with the current workflow. A static page still exposes request data to its host and potentially to third parties. Review the existing review frame separately.
+**Proposed starting point.** Publish approved information and preserve the existing MassageBook booking route. Customers can reach the service list without giving Golden Clover Recovery (GCR) a second copy of their identity, location, intake or card details. Keep booking, form verification, existing certificates and membership support with the current workflow. A static page still exposes request data to its host and potentially to third parties. Review the Google Map on Contact and the MassageBook reviews on Home separately from each other and from booking.
 
 **First priority for the owners.** Check permitted payment routes and disclosures for each service, especially IV and combined offers. Include routes that can operate after staff schedule a visit or while the website is suspended. Do not promise selective approval. The owner reports automatic online confirmation for both new and returning customers. The future goal requires staff approval **before** confirming guests and new customers or accounts, including prepaid visits. Separate booking status, payment status, intake completion and clinical eligibility.
 
@@ -46,11 +46,26 @@ The business owner approves purposes, recipients and retention with qualified re
 
 ## Where information moves
 
-1. **Now.** A visitor requests public files from GitHub Pages on `main:/docs`. [GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) records visitor IP addresses for security. The home page can request the separate MassageBook reviews frame before the visitor selects a booking link. All twelve booking links share the [existing destination](MASSAGEBOOK_INTEGRATION.md#current-integration-baseline). Preserve both referral parameters. Never append a person, visit or intake identifier.
+1. **Now.** A visitor requests public files from GitHub Pages on `main:/docs`. [GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) records visitor IP addresses for security. [Home](../docs/index.html) embeds MassageBook reviews and [Contact](../docs/contact.html) embeds a Google Map. The browser can contact each provider without a deliberate booking or directions click. All twelve booking links share the [existing destination](MASSAGEBOOK_INTEGRATION.md#current-integration-baseline). Preserve both referral parameters. Never append a person, visit or intake identifier.
 2. **Booking.** Customers contact the business directly or use a provider route. Staff and customers schedule in MassageBook. The provider sends appointment reminders. The owner sends forms through MassageBook and checks completion there. Calendar synchronization remains unverified. Google Calendar, search listings and Reserve with Google are distinct routes. Referral activation is unknown.
 3. **Money.** The owner reports Stripe processing through MassageBook and separate Square card transactions. [MassageBook Pay uses Stripe](https://support.massagebook.com/hc/en-us/articles/26136662287501-MassageBook-Pay-Overview-FAQs) and [both processors can coexist](https://support.massagebook.com/hc/en-us/articles/41890671879437-Can-I-connect-Square-and-MassageBook-Pay-at-the-same-time). Neither establishes this account’s default, routing by event or direct Stripe access. Match processor results to each booking and one sale, then reconcile payouts, independent tenders and manual financial summaries. Never copy private Notes or full provider exports into GCR.
 4. **Possible future.** Reviewed GitHub source would produce static Astro output for Cloudflare. A customer could follow a hosted payment link or use approved provider fields. Only if justified, an isolated server adapter would verify a payment with the provider, process authenticated events and return limited status. A separately approved identity or data service might hold settings, verified references and audit events. No public MassageBook write interface or single sign-on is assumed.
 5. **Return paths.** Messages return to their original channels. An authorized dashboard could start with links to provider tools. Require explicit scope, documented permissions, secure transport, failure handling, deletion and recovery for each new transfer, including queues, exports, logs and subprocessors. If a source is stale or unavailable, show that status and stop dependent writes.
+
+## Embedded services and location privacy
+
+**Source correction · Step 1.10 · 2026-12-16.** Local HTML confirms one frame on each of those pages and six separate directions links across the site. The map query includes a destination. A frame can expose network and browser information, a referring page subject to policy and provider storage identifiers. A directions link can disclose a destination even in unclicked markup. The [audit](WEBSITE_AUDIT.md#dependencies-error-states-and-privacy) and this source check establish neither live traffic nor provider retention.
+
+**Proposed tests for [location controls](REQUIREMENTS.md#r0103-keep-location-disclosure-under-owner-control) and [third-party requests](REQUIREMENTS.md#r0602-prevent-requests-from-disabled-features).** In a protected future preview use synthetic locations and intercepted requests. Exercise all eight on/off combinations of map, location details and reviews, then vary permitted location fields, directions and review presentation separately. Check initial load, interaction, navigation, reload after a setting change and a returning visitor with a warm cache.
+
+| Business-owner choice | Required observation |
+|---|---|
+| Publish selected location details independently | A public address can appear as text with the map off. Withhold it and check HTML, structured data, social previews, scripts, image metadata, cached output, pins, coordinates, directions and review content for revealing values. Allow only separately cleared public area information. If a provider could reveal withheld details, suppress that mode. |
+| Hide the Google Map | Zero map loads or preparatory connections, including hidden frames, prefetch, remote thumbnails and background proxies. A separately approved directions action can open a permitted destination only on selection. Inspect both Google and Apple destinations. |
+| Hide MassageBook reviews | Zero review requests, resource hints or copied testimonials. Retain the normal deliberate booking handoff, including attribution. Count by feature and destination so a shared provider host never masks a review request. |
+| Enable a permitted feature | Check [optional modes](REQUIREMENTS.md#r0603-make-optional-maps-and-reviews-safe-to-use) individually. Compare omitted, link-only and embedded presentation as applicable. Withhold any required consent or block a provider. No premature requests, automatic fallback to another third party or loss of navigation, contact or booking. |
+
+Check request **attempts** at the browser and any GCR intermediary, even if blocked. Hiding a loaded frame with CSS fails. A failed check blocks release of the affected mode. Verify withdrawal from controlled caches and identify independent external listings or copies for separate action. A site setting cannot retract information already sent.
 
 ## Privacy and contractual review
 
@@ -167,7 +182,7 @@ The [six original topics](MASSAGEBOOK_INTEGRATION.md#owner-verification-checklis
 2. Who will review healthcare status, service claims, agreements, intake and retention obligations? Which fields reach calendars, notifications, replies, maps and tracking today? Which forms and signatures apply by service, and how are exceptions escalated?
 3. Who can contain an incident, recover access and support existing gift holders and members? Which renewal, credit, rollover, cancellation and redemption exceptions must survive a suspension?
 
-**Before any informational release.** Which services, travel limits, prices, durations, policy wording, assets and rights are approved for publication? Is off-menu mobile massage available? Which legacy routes, contacts, review presentation and disclosures should carry forward? Who verifies the recovery and rollback checklist?
+**Before any informational release.** Which services, travel limits, prices, durations, policy wording, assets and rights are approved for publication? Is off-menu mobile massage available? Which legacy routes, contacts, location fields, directions, map, review presentation and disclosures should carry forward? Who verifies the recovery and rollback checklist?
 
 **Only before expanding the relevant feature.**
 
@@ -176,4 +191,4 @@ The [six original topics](MASSAGEBOOK_INTEGRATION.md#owner-verification-checklis
 - **Access and communication.** Which people need each permission, what recovery process is acceptable, and would separate identities with a shared workspace meet the owner’s needs? Verify business-only number continuity, sender rights, replies and consent before integration.
 - **Operations and recovery.** What outage and data loss can be tolerated per system? Which supported exports, retention periods, storage arrangements, specialist supply controls, accounting formats and weekly exceptions are actually needed?
 
-**Review boundary.** Publication of this assessment on `develop` is authorized for independent review. Provider contact, account inspection, system testing and further roadmap work require separate authorization.
+**Review boundary.** The owner reported independent approval of the Step 1.9 assessment at `9e015b0`. The Step 1.10 publication authorization covers documentation only. The proposed checks require separate authorization before any system testing, provider contact or account inspection.

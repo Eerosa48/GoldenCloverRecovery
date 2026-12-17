@@ -24,6 +24,7 @@ Compare these options during [Phase 3](ROADMAP.md) using the same content and re
 - **Color and depth.** Explore restrained gradients, smooth color transitions, layered surfaces and subtle shadows. Keep text and controls legible across each background. The existing gold booking text on indigo measured 2.59 to 1 in the audit. Compare changes to shades and text colors against the WCAG 2.2 AA target.
 - **Type and layout.** Compare modern typography, spacing and hierarchy from mobile through tablet and desktop. Check wrapping, enlarged text, keyboard navigation, visible focus, meaningful alternative text and clear form labels. Include Windows desktop browsers and actual iPhones and iPads in validation.
 - **Motion and performance.** Use purposeful animation and microinteractions to indicate changes such as focus or confirmation. Respect reduced motion. Keep essential content and navigation available if effects or scripts fail. Check loading and responsiveness on mobile before retaining an effect.
+- **Optional features.** In Phase 3 compare the same page with all optional sections off, one on and representative combinations, including a failed embed or maintenance notice. Show how content reflows and where focus moves when an action disappears. Review navigation, spacing, hierarchy and task completion on Windows, iPhone and iPad against [R03.08](REQUIREMENTS.md#r0308-keep-layouts-complete-in-every-supported-state).
 
 ## Shared implementation conventions
 
