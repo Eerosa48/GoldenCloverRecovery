@@ -1,6 +1,6 @@
 # Square payments and digital commerce assessment
 
-Phase 1 · Step 1.7 · U.S. business · Research date 2026-12-15 · [Project status](PROJECT_STATUS.md)
+Phase 1 · Step 1.7 · U.S. business · Original research 2026-12-15 · Reconciled 2026-12-16 · [Project status](PROJECT_STATUS.md)
 
 ## Executive summary
 
@@ -14,8 +14,8 @@ This assessment makes no architecture, product, spending, migration or release d
 
 ## Baseline and evidence
 
-- **Owner-confirmed practice.** The [operating baseline](BUSINESS_OPERATIONS.md) identifies Square for cards and domain registration, no reported paid Square software subscription, and manual financial tracking. MassageBook Practice manages bookings, forms and most advance payments. The six [MassageBook account questions](MASSAGEBOOK_INTEGRATION.md#owner-verification-checklist) remain unanswered. No payment processor connection, rate, plan version or setting is inferred from the owner's preference for Square.
-- **Research method.** Every inline external reference is an official U.S. Square or MassageBook source, framework or platform guide, or U.S. government guidance reviewed on **2026-12-15**. The links record the source URLs. Research used public documentation only. No provider account, customer record, credential or live workflow was accessed.
+- **Owner report, updated 2026-12-16.** The [operating baseline](BUSINESS_OPERATIONS.md) identifies Square for independent card payments and domain registration, no reported paid Square software subscription and manual financial tracking. The owner describes Stripe processing through MassageBook, which handles bookings, forms and most advance payments. No deposits are currently taken. The [six operational answers](MASSAGEBOOK_INTEGRATION.md#owner-verification-checklist) do not establish exact processor configuration or fee automation.
+- **Research method.** Each original external reference is an official U.S. Square or MassageBook source, framework or platform guide, or U.S. government guidance reviewed on **2026-12-15**. The links record the source URLs. Research used public documentation only. No provider account, customer record, credential or live workflow was accessed.
 - **Labels.** **Supported** identifies a documented product capability. **Free** identifies a published no-subscription option with possible usage fees. **Conditional** flags required settings, permission, seller eligibility or product access. **Paid** identifies a documented upgrade. **Unsupported** denotes an express restriction in the named route. **Unverified** means the reviewed evidence does not establish the capability for GCR.
 
 ## Service eligibility and privacy
@@ -57,7 +57,7 @@ The [Catalog API](https://developer.squareup.com/docs/catalog-api/what-it-does) 
 
 - **Discounts.** [Order discounts](https://developer.squareup.com/docs/orders-api/discounts) can target individual lines or an order. [Payment Links](https://squareup.com/help/us/en/article/8364-customize-square-payment-links) allow one enabled marketing coupon. Check [coupon creation permissions and plans](https://squareup.com/help/us/en/article/8485-create-vanity-code-coupons). Verify channel support for each offer. For any future custom cart validate eligibility, dates, quantity thresholds, usage, stacking and final totals on the server. Prevent replay and simultaneous overuse. Never assume a code works in both providers.
 - **Bundles.** The paid [inventory bundle feature](https://squareup.com/help/us/en/article/8057-create-managing-bundles-with-square-for-retail) groups items for sale and stock tracking. For an agreed service bundle price, distinguish a discounted order from the right to attend several future visits. Neither quantity discounts nor a receipt track remaining visits.
-- **Deferred.** [Subscriptions](https://developer.squareup.com/docs/subscriptions-api/overview) can generate recurring charges for plans. They do not independently manage attendance or membership benefits. Keep subscriptions and premium memberships disabled. Square’s [payment terms](https://squareup.com/us/en/legal/general/payment) restrict certain membership and subscription activities. Obtain written clarification of eligibility for the specific offering before evaluating renewal consent, cancellation, payment recovery, pricing and the authority for benefits.
+- **Deferred.** [Subscriptions](https://developer.squareup.com/docs/subscriptions-api/overview) can generate recurring charges for plans. They do not independently manage attendance or membership benefits. Keep new Square subscriptions and custom memberships disabled. Preserve existing MassageBook memberships and credits. Square’s [payment terms](https://squareup.com/us/en/legal/general/payment) restrict certain membership and subscription activities. Obtain written clarification of eligibility for the specific offering before evaluating renewal consent, cancellation, payment recovery, pricing and the authority for benefits.
 
 ### What the recipient owns
 
@@ -80,6 +80,8 @@ The purchaser should not complete intake for the recipient. Disclose approval, i
 ## MassageBook and Square together
 
 **No processor switch is proposed.** [Both connections](https://support.massagebook.com/hc/en-us/articles/41890671879437-Can-I-connect-Square-and-MassageBook-Pay-at-the-same-time) may coexist, with one default for client payments. A MassageBook Pay transfer connection for network gift payouts does not prove it is the active card processor. This distinction affects prepayments and missed-visit protections.
+
+**Step 1.9 · Guidance checked 2026-12-16.** [MassageBook Pay](https://support.massagebook.com/hc/en-us/articles/26136662287501-MassageBook-Pay-Overview-FAQs) uses Stripe. The owner's report alone does not establish the exact product, default, any linked Square account or authorization for a particular charge. The integration rows below are conditional. Check [Stripe’s restrictions](https://stripe.com/legal/restricted-businesses) independently of Square’s. Include existing certificates, recurring memberships, optional later prepayment and missed-visit fees in the review. Continue to match independent payments once against the booking. Preserve original processor access for refunds and disputes.
 
 | Operation | Documented behavior | What to verify or reconcile before any change |
 |---|---|---|
@@ -178,13 +180,6 @@ Before any future switch, reconcile open authorizations, invoices, prepaid visit
 
 ## Private owner verification
 
-The six [Step 1.6 questions](MASSAGEBOOK_INTEGRATION.md#owner-verification-checklist) remain open. For Square, a brief private summary is sufficient. Do not share credentials, identifiers, screenshots, codes, clinical details, financial records or customer data in Git.
+The [Step 1.9 checklist](DATA_SECURITY_PRIVACY.md#owner-questions) consolidates remaining questions after the owner’s operational update. Check service and channel eligibility first. Before any future commerce change, verify seller limits, plan and fee categories, transfers, phone checkout route, saved-method permissions, matching and refund rights. Identify obligations to existing gift holders and members, stop controls, exports and recovery support. Keep evidence private.
 
-1. **Eligible services.** Which offerings require a private review of prescription-product involvement? Which in-person, remote, gift and missed-visit charges has Square explicitly permitted for each service?
-2. **Account and fees.** Which current or legacy plan, locations, transfer schedule and rate categories apply? Are any features restricted or subject to verification?
-3. **Actual checkout.** Which app handles a phone tap and which processor receives online payments? How are independent sales, saved-card permissions, deposits and refunds matched to appointments?
-4. **Gifts.** Are there outstanding balances or packages in either system? Should a gift promise dollar value or specified visits? Where must it be redeemable, and who handles exceptions?
-5. **Customer experience.** Which eligible purchases need a cart, guest checkout, wallets, tips or invoices? Are separate hosted pages acceptable initially? Which receipts and notifications should each provider send?
-6. **Operations.** Who needs payment, refund, reporting and inventory permissions? Which exports, reconciliation routines, retention and recovery arrangements are required?
-
-**Review status.** The owner reported ChatGPT’s approval of Step 1.7 at `1285b30`. The supplement above belongs to Step 1.8. Use the [consolidated follow-up](ADDITIONAL_CAPABILITIES.md#private-verification) for private review. Recommendations remain proposals. Provider contact, testing, configuration and implementation require separate owner authorization.
+**Review status.** The owner reported ChatGPT’s approval of Steps 1.7 and 1.8 at `1285b30` and `ed4f2c7`. Recommendations remain proposals. Provider contact, testing, configuration and implementation require separate owner authorization.

@@ -2,6 +2,8 @@
 
 Security is a continuous requirement, not a final-phase activity. This document is a baseline checklist, not a finding of compliance or legal advice.
 
+The [Step 1.9 assessment](DATA_SECURITY_PRIVACY.md) maps current and possible data flows, proposes [release checks](DATA_SECURITY_PRIVACY.md#release-gates) and assigns [risks for review](DATA_SECURITY_PRIVACY.md#risk-register). It distinguishes existing provider responsibilities from future GCR controls. D14–D18 remain pending. Keep account evidence, incident details and recovery material outside this public project.
+
 ## Data boundaries and access
 - Repository is public at initialization. Never commit credentials, tokens, private business records, customer data, medical data, raw card data or private exports. Do not store secrets in public assets, generated bundles, logs or shared documentation. Use environment-specific secret storage, least privilege, MFA and secret scanning/review.
 - Determine applicable healthcare/privacy rules, contractual obligations and provider suitability (including BAAs where required) before any flow that may disclose health-related information, including appointment details, forms, tracking, logs, analytics and communications. Minimize data and avoid unapproved third-party trackers. No custom medical records; no PHI in free-tier Supabase or unapproved systems. Use synthetic test data.

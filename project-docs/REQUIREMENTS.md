@@ -21,7 +21,11 @@ Initial owner-approved scope and priorities. Detailed acceptance criteria and pr
 
 ## Constraints from the operating baseline
 
-- **R04–R06 and R12.** Preserve the existing [MassageBook workflows](BUSINESS_OPERATIONS.md) when evaluating changes. Account for booking, intake, advance payments and the use of saved payment methods for applicable late cancellation and no-show fees. Square remains the preferred card processor. No permission to move forms or payment methods between providers is implied.
+- **R04–R06 and R12.** Preserve [current operations](BUSINESS_OPERATIONS.md) and booking attribution. The owner reports automatic online confirmation, no deposits, Stripe processing through MassageBook and independent Square payments. Keep existing certificates, membership benefits, saved-method permissions and refund routes intact. Verify each processor and service before adding collection. No transfer of forms or payment methods is assumed.
+- **R04, R08 and R12.** Evaluate administrative approval **before confirmation** for guests and new customers or accounts, even when prepaid. This future goal differs from reported behavior. Verify selective approval, first-visit identification, hold and refund handling across channels before promising it. Preserve owner verification of required intake.
+- **R04, R06 and R12.** Keep MassageBook as the authoritative booking system initially. Before relying on Google Calendar, verify synchronization reliability, controls for each direction and accurate appointment times across time zones. Prevent duplicate appointments, scheduling conflicts and disclosure of personal events.
+- **R04–R06.** Support configurable cancellation terms and applicable fees under administrative control. Disclose terms before booking and verify customer authorization before charging a saved method. Automatic charging remains unverified.
+- **R06, R07 and R11.** See the [proposed release checks](DATA_SECURITY_PRIVACY.md#release-gates). Existing provider memberships remain distinct from deferred custom subscriptions. No new customer account, data store or administrative authentication choice follows from this assessment.
 - **R09.** Inventory tracking is a future capability. Manual entry of newly received supplies and quantity updates is a proposal. There is no established inventory system to assume for migration.
 - **All phases.** Apply the [free-first policy and paid service review](PROJECT_OVERVIEW.md). The baseline does not establish provider integration rights or change release priorities.
 

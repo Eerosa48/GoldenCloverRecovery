@@ -1,6 +1,6 @@
 # Business operations and workflows
 
-Phase 1 · Step 1.4 assessment on 2026-12-14 · Step 1.5 baseline on 2026-12-15 · [Project status](PROJECT_STATUS.md)
+Phase 1 · Step 1.4 assessment on 2026-12-14 · Step 1.5 baseline on 2026-12-15 · Step 1.9 reconciliation on 2026-12-16 · [Project status](PROJECT_STATUS.md)
 
 The project owner and ChatGPT assessed seven areas of business operations in Step 1.4. The business owner clarified the current systems, subscriptions and workflows in Step 1.5. **No feature, provider change, architecture or release scope was approved in either step.** The [decision log](DECISIONS.md), [requirements](REQUIREMENTS.md) and [security safeguards](SECURITY.md) still govern the project.
 
@@ -10,14 +10,14 @@ Across all seven areas, the owner wants one cohesive Golden Clover Recovery expe
 
 ## Existing systems, subscriptions and cost baseline
 
-The following reflects the business owner's account as of 2026-12-15. It identifies the types of costs already associated with operations. Exact charges, billing records and private account details stay outside Git.
+The following reflects the business owner's account as of 2026-12-16. It identifies the types of costs already associated with operations. Exact charges, billing records and private account details stay outside Git.
 
 | System or expense | Current use | Cost baseline |
 |---|---|---|
 | MassageBook Practice | Central appointment management, intake forms and most advance payments | Existing paid plan. The [Step 1.6 assessment](MASSAGEBOOK_INTEGRATION.md) separates published website integration features from settings and fees requiring verification. |
 | Square | Primarily card processing and management of the existing domain registration | The owner reports no paid Square software subscription. Transaction processing fees apply. Account for domain renewal separately. |
 | Website hosting | GitHub Pages publishes the existing site, as recorded in the [architecture](ARCHITECTURE.md). | Domain registration and hosting are separate. No change to either is planned in this assessment. |
-| Google services | Google Calendar is the preferred calendar view. Current synchronization is unverified. | No paid Google subscription. |
+| Google services | Google Calendar is the preferred secondary view. Reliable synchronization with MassageBook remains unverified. | No paid Google subscription. |
 | Accounting | Manual recordkeeping described in section F | No paid accounting software subscription. |
 | Advertising and other software | No paid advertising services, other professional software subscriptions or reusable personal software licenses identified | No additional plan or license to rely on when evaluating options. |
 
@@ -27,6 +27,8 @@ The [free-first policy](PROJECT_OVERVIEW.md) applies to development and ongoing 
 
 **Confirmed today.** The owner confirmed the accuracy of the published business information in the [content inventory](CONTENT_INVENTORY.md). All four categories remain active — Functional Massage, Prenatal / Postpartum Massage, IV Hydration Therapy and Ultimate Recovery Combo. The business has one practitioner and no employees. The owner's spouse provides technical and website support. Mobile IV service is available. **Mobile massage remains unconfirmed.**
 
+**Step 1.9 · Owner report.** MassageBook carries the current services, including functional and prenatal/postpartum massage, IV and massage combinations, IV add-ons, scalp massage and head/neck/jaw focus. The [public menu check](MASSAGEBOOK_INTEGRATION.md#public-menu-check) distinguishes visible offers from add-ons and private setup. Only IV options appeared under travel.
+
 **Owner goals**
 
 - Let an administrator maintain services, categories, locations, prices, appointment lengths and availability independently. Allow packages and add-ons as the catalog changes.
@@ -34,20 +36,22 @@ The [free-first policy](PROJECT_OVERVIEW.md) applies to development and ongoing 
 
 **Possible expansion.** The business may add services, open additional locations, establish a dedicated facility or bring in other practitioners. No expansion schedule or staffing change is assumed.
 
-**Still open.** Which offerings are mobile, which details should be public, and where should customers see eligibility and policies? Confirmation of business facts leaves the separate reviews of health claims, professional wording and [asset permissions](ASSET_INVENTORY.md) outstanding.
+**Still open.** Is massage available by special arrangement off-site? Which details should be public, and where should customers see eligibility and policies? Confirmation of business facts leaves the separate reviews of health claims, professional wording and [asset permissions](ASSET_INVENTORY.md) outstanding.
 
 ## B. Appointments and scheduling
 
 **Confirmed today.** Customers may first make contact through MassageBook, phone, SMS, email or in person. The owner manages **all bookings in MassageBook**, regardless of how the customer first got in touch. **All intake forms are handled exclusively through MassageBook.** Availability changes periodically. The [website audit](WEBSITE_AUDIT.md) found that all 12 booking links lead to one MassageBook service list.
 
-**Needs confirmation.** Social media may also generate inquiries. The owner believes bookings require approval. Verify which requests actually await approval, whether MassageBook syncs with Google Calendar and which changes flow in each direction. The existing intake process gives no assurance that another system may access or copy forms.
+**Current operation · Owner report, 2026-12-16.** Online bookings confirm automatically with no reported distinction between new and returning customers. This supersedes the earlier belief that requests awaited approval. Appointment reminders are automatic. The business owner sends intake forms manually through MassageBook and personally verifies completion. MassageBook controls availability and appointments.
+
+**Still unverified.** Selective approval by client and channel, exact form and reminder settings, calendar integration settings and possible social media inquiries. See [provider options and safeguards](MASSAGEBOOK_INTEGRATION.md#operational-options). No permission to access or copy forms follows from the current practice.
 
 ### Owner goals for an appointment
 
 | Stage | Desired handling |
 |---|---|
 | Request | Support guests and a faster path for returning customers. Prefer booking within the website where MassageBook integration permits it. Preserve the visibility and new customers that MassageBook brings. |
-| Check availability | Keep one authoritative schedule across every channel and prevent double bookings. Allow flexible hours and exceptions. Keep Google Calendar as a central view of the business schedule. |
+| Check availability | Keep MassageBook authoritative initially. Prevent duplicate appointments and scheduling conflicts across channels. Support flexible hours and exceptions. Verify appointment times, time zones and each synchronization direction before relying on a separate business calendar. |
 | Check mobile visits | Check the service area, customer location, surrounding appointments, travel, setup and buffers. Start with configurable geographic limits and time buffers if feasible. More advanced travel-time calculations are a possible later enhancement. |
 | Set deposit terms | Allow configurable deposits for new customers or individually designated customers, with appropriate administrator overrides of deposit policy. |
 | Review and confirm | **Every guest or new-account booking requires administrative approval before confirmation, even when prepaid.** A deposit or payment alone cannot confirm the appointment. |
@@ -60,17 +64,18 @@ The [free-first policy](PROJECT_OVERVIEW.md) applies to development and ongoing 
 
 **Confirmed today**
 
-- Relatively few customers pay in advance. Those payments generally go through MassageBook. Some customers keep a payment method on file there, which the owner can charge for applicable late cancellation and no-show fees.
+- The owner reports Stripe processing through MassageBook and Square for independent card transactions. Relatively few customers pay in advance, generally through MassageBook. No deposits are currently taken. Some clients have saved methods there. Late cancellations may incur a fee under the applicable policy. The collection process, automatic charging and no-show rules remain unverified.
 - The owner prefers Square for card payments because of its convenience, tap-to-pay capability and her experience with transfer times. The business also accepts cash, Venmo and Zelle.
 
 **Reported or unverified.** The owner has a Square reader. Earlier reports mentioned accepting cards directly on an iPhone and using Apple Pay. PayPal use is unconfirmed and Google Pay is believed to be unused. Verify how payments are reconciled, which processor handles MassageBook transactions and whether any other system may use a saved method.
 
-**Step 1.7 review.** The [Square assessment](SQUARE_INTEGRATION.md) separates supported payment routes from the owner's settings. Check [service eligibility](SQUARE_INTEGRATION.md#service-eligibility-and-privacy) privately before relying on remote collection for IV or combined services. The [MassageBook supplement](MASSAGEBOOK_INTEGRATION.md#square-interoperability-supplement) covers contactless checkout, the effect of gift purchases on new-client rules and the risk of duplicating gift balances. All six earlier account questions remain open.
+**Step 1.7 review.** The [Square assessment](SQUARE_INTEGRATION.md) separates supported payment routes from the owner's settings. Check [service eligibility](SQUARE_INTEGRATION.md#service-eligibility-and-privacy) privately before relying on remote collection for IV or combined services. The [MassageBook supplement](MASSAGEBOOK_INTEGRATION.md#square-interoperability-supplement) covers contactless checkout, the effect of gift purchases on new-client rules and the risk of duplicating gift balances. The [six operational answers](MASSAGEBOOK_INTEGRATION.md#owner-verification-checklist) leave account settings and permissions unverified.
 
 **Owner goals**
 
 - Accept payments before or after visits, including payment in advance when booking. Support invoices, payment requests, deposits, outstanding balances and optional tips at checkout or after the appointment.
 - Prefer one branded checkout for eligible services, deposits, packages, invoices and gifts. Offer optional saved methods only through approved payment-provider functions. Custom systems must never collect or store raw card details.
+- Allow authorized administrators to configure cancellation policies and applicable fees, review exceptions and decide whether to charge. Disclose terms to customers before booking. Verify authorization for each use of a saved payment method.
 - Allow configurable promotions, coupons, discounts and bundle pricing. Enforce eligibility, dates and usage limits securely. Retain the existing requirement for server-side validation of prices, totals and payment results before fulfillment.
 - Provide branded receipts, invoices, confirmations and related messages that can be reconciled with provider records. Support mobile financial administration and applicable tax calculation and reporting, subject to professional and provider verification.
 - Support digital gift cards and service certificates with the distinctions in section E.
@@ -108,6 +113,8 @@ The [free-first policy](PROJECT_OVERVIEW.md) applies to development and ongoing 
 
 **Confirmed today.** The business sells no physical products and has no established inventory tracking system. Supplier purchases are made manually outside the website.
 
+**Owner report · Existing offers.** MassageBook already offers gift certificates and memberships. The business does not currently offer separate prepaid multi-session packages. Promotional handouts are managed manually with expiration dates and usage restrictions. Preserve existing redemptions, credits and support for cancellations or billing issues when evaluating changes.
+
 ### Owner goals for gifts and packages
 
 | Stage | Desired handling |
@@ -125,7 +132,7 @@ The [free-first policy](PROJECT_OVERVIEW.md) applies to development and ongoing 
 - Show estimated remaining stock, usage trends, depletion dates and restocking needs. Maintain editable supplier details, purchasing links and purchase history.
 - Allow independent activation and deactivation of products, categories and the storefront. Retain appropriate history for inactive items and supplies.
 
-**Future possibilities.** Physical merchandise and physical gift cards may eventually be sold in person. Downloadable digital products are another option. Paid subscriptions and premium memberships remain disabled and deferred.
+**Future possibilities.** Physical merchandise and physical gift cards may eventually be sold in person. Downloadable digital products are another option. New GCR subscriptions and custom memberships remain disabled and deferred.
 
 **Initial exclusions.** No online physical product orders, shipping, online orders for local pickup or direct ordering integrations with Amazon or specialist suppliers.
 
@@ -186,7 +193,7 @@ These tensions remain open. The [approved direction](PROJECT_OVERVIEW.md) and [r
 
 ## Evidence still needed
 
-The [Step 1.8 assessment](ADDITIONAL_CAPABILITIES.md) compares existing tools and future options for sections D–G, including local search visibility, automation and emergency controls. Its [private verification list](ADDITIONAL_CAPABILITIES.md#private-verification) groups unresolved checks across the assessments. These proposals leave the current practices and owner goals above unchanged.
+The [Step 1.8 assessment](ADDITIONAL_CAPABILITIES.md) compares existing tools and future options for sections D–G, including local search visibility, automation and emergency controls. The [Step 1.9 checklist](DATA_SECURITY_PRIVACY.md#owner-questions) consolidates the remaining questions.
 
 The baseline records current use. The [MassageBook assessment](MASSAGEBOOK_INTEGRATION.md) compares published options with the owner's goals. It remains unclear whether the business can require approval for guests and new accounts, including prepaid visits, while preserving direct booking for returning clients across all channels.
 

@@ -1,10 +1,10 @@
 # Project status
 
-Last updated 2026-12-15 · **Phase 1 audit in progress — Step 1.8 public research complete, independent review pending**
+Last updated 2026-12-16 · **Phase 1 audit in progress — Step 1.9 complete, independent review pending**
 
 **Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`.
 
-**Current milestone.** The owner reported ChatGPT's independent review and approval of Step 1.7 at [`1285b30`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/1285b30d27956ded4ebcaa154338ccdfc11cee63). Step 1.8 began on clean `develop` at that revision, matching GitHub. The owner authorized publication of the [assessment](ADDITIONAL_CAPABILITIES.md), both provider supplements and four related documentation updates to `develop` for ChatGPT’s independent review. All recommendations remain proposals.
+**Current milestone.** The owner reported ChatGPT’s independent review and approval of Step 1.8 at [`ed4f2c7`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/ed4f2c79726c088836f8d0047566f3234bb8dcc0). Step 1.9 began on clean `develop` at that revision, matching GitHub. The owner authorized publication of the [data, security and privacy assessment](DATA_SECURITY_PRIVACY.md) and operational reconciliation on `develop` for ChatGPT’s independent review after the privacy corrections. Recommendations remain proposals.
 
 ## Development workflow — Recovery-first initiative concluded
 
@@ -20,7 +20,7 @@ Last updated 2026-12-15 · **Phase 1 audit in progress — Step 1.8 public resea
 
 Final validation covered the eight intended paths, PowerShell syntax, script hashes, Markdown rendering, table structure, relative links and whitespace. Review found no private session data or credentials. All 36 production files matched `origin/main`. No global settings, native compaction controls, other projects or hosting settings were changed. No active experimental monitoring, persistent process, automatic thread creation or new dependency was introduced.
 
-**Milestone handoff.** Continue in the existing local project on `develop`. Read the [contributor instructions](../AGENTS.md) and required documents, verify HEAD and any local changes, and report outstanding approvals. No additional Phase 1 work is authorized.
+**Context initiative handoff.** Continue in the existing local project on `develop`. Read the [contributor instructions](../AGENTS.md) and required documents, verify HEAD and any local changes, and report outstanding approvals. This workflow grants no additional Phase 1 authorization.
 
 ## Phase 1 — Website and business audit
 
@@ -28,19 +28,31 @@ Final validation covered the eight intended paths, PowerShell syntax, script has
 |---|---|
 | [1.1 Website technical audit](WEBSITE_AUDIT.md) | All 80 local references resolved. Twelve booking links lead to one MassageBook list. Four pages showed 48 px horizontal overflow at 900 and 1,024 CSS px. Without scripts the mobile menu stayed closed and 62 reveal targets remained transparent under normal motion settings. Booking text contrast measured 2.59 to 1. |
 | [1.2 Branding and asset inventory](ASSET_INVENTORY.md) | Cataloged all 36 files, including 19 images and ten fonts. The 5,001 × 5,001 Instagram PNG occupies 1,335,709 bytes for a 36–40 px display. All five CSS faces declare 800 while the files report 400 or 700. All ten credited filenames resolve. Reuse rights remain unverified. |
-| [1.3 Content and service inventory](CONTENT_INVENTORY.md) | Mapped the five pages, four service categories, repeated business facts, calls to action, credits, policy gaps and claims requiring review. Local pages publish no prices and only the IV service gives a typical duration. Provider-side details remain unknown. |
+| [1.3 Content and service inventory](CONTENT_INVENTORY.md) | Mapped the five pages, four service categories, repeated business facts, calls to action, credits, policy gaps and claims requiring review. Local pages publish no prices and only the IV service gives a typical duration. Provider-side details were outside this inventory. See the later [public menu check](MASSAGEBOOK_INTEGRATION.md#public-menu-check). |
 | [1.4 Business operations and workflows](BUSINESS_OPERATIONS.md) | Consolidated the seven areas assessed by the owner and ChatGPT. The owner confirmed the published business information, all four active service categories and mobile IV availability. The assessment separates current practice, uncertainty, desired workflows, recommendations, deferrals and exclusions. |
 | [1.5 Existing systems, subscriptions and cost baseline](BUSINESS_OPERATIONS.md) | Recorded the owner's current tools, expense categories and communication preferences. Corrected the inventory workflow and documented the free-first policy and approved brand direction. |
 | [1.6 MassageBook integration investigation](MASSAGEBOOK_INTEGRATION.md) | Compared four approaches, Practice plan features, costs, operational constraints, privacy, portability and fallback options using official public sources. Account settings and live behavior remain unverified. |
-| [1.7 Square integration investigation](SQUARE_INTEGRATION.md) | Compared U.S. payment and gift routes, appointment interoperability, administration, fees, privacy, technical controls, recovery and long-term booking alternatives. The six Step 1.6 account questions remain open. |
+| [1.7 Square integration investigation](SQUARE_INTEGRATION.md) | Compared U.S. payment and gift routes, appointment interoperability, administration, fees, privacy, technical controls, recovery and long-term booking alternatives. Step 1.9 updates the operational baseline. |
 | [1.8 Additional business capabilities](ADDITIONAL_CAPABILITIES.md) | Compared six business areas and documented provider limits, costs, risks, priorities, proposed phases and outstanding checks. Account and live workflow validation remain open. |
+| [1.9 Data, security and privacy](DATA_SECURITY_PRIVACY.md) | Reconciled six owner answers and public menu observations. Mapped records, provider boundaries, release checks, incident response, recovery and eleven prioritized risks. |
+
+### Step 1.9 — 2026-12-16
+
+- **Operations.** [Business operations](BUSINESS_OPERATIONS.md) records automatic online confirmation and reminders, manual intake distribution and verification, Stripe processing reported through MassageBook, independent Square use and no current deposits. Calendar synchronization and automatic fee collection remain unverified. Approval before confirmation for guests and new customers, including prepaid visits, remains a future goal.
+- **Evidence.** Codex independently checked the [public menus](MASSAGEBOOK_INTEGRATION.md#public-menu-check). Seven office massage and combination choices, five IV listings in each location mode, no visible travel massage or combination, seven service certificates and three monthly memberships matched the supplied observations. Preserve existing issuer obligations. Custom memberships remain deferred.
+- **Assessment.** The [Square](SQUARE_INTEGRATION.md) and [additional capabilities](ADDITIONAL_CAPABILITIES.md) updates distinguish reported use from documented possibilities. The [requirements](REQUIREMENTS.md), [security baseline](SECURITY.md) and [roadmap](ROADMAP.md) point to proposed release checks. D14–D18 remain pending. No infrastructure or identity service selected.
+- **Priorities.** Review existing collection routes, especially IV and combinations, sensitive disclosures, recovery access and ongoing obligations privately. Account settings, permissions, professional applicability and live behavior remain unverified.
+
+**Verification.** Checked GitHub branch tips and unchanged production source at `fa105ea`. All 36 files matched `origin/main` apart from three known Windows line endings. All twelve booking destinations, both referral parameters and the separate reviews frame are intact. Checked the ten Markdown files for rendering, tables, local links, references, whitespace and public-repository hygiene. Review found no private records, customer data or credentials. No build or type checks apply to documentation. No private account access, live booking, payment, security testing, configuration or deployment.
 
 ### Step 1.8 — 2026-12-15
+
+The owner reported ChatGPT’s independent approval of Step 1.7 at [`1285b30`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/1285b30d27956ded4ebcaa154338ccdfc11cee63). Step 1.8 began on clean `develop` at that revision. The following dated entries preserve findings at the time of each audit.
 
 - **Proposal.** Keep MassageBook authoritative for appointments, intake and booking notices. Use Square for permitted commerce. Preserve direct Gmail and phone replies. Evaluate private manual supply and financial records, weekly reconciliation and free search tools before custom integrations.
 - **Continuity.** [Staff-scheduled appointments](MASSAGEBOOK_INTEGRATION.md#optional-prepayment-and-staff-bookings) can still allow later client payment. Confirm effective restrictions by service, client and channel. [Square directories, partner gift sales and shared links](SQUARE_INTEGRATION.md#external-sales-and-checkout-choices) need separate suspension checks. Keep the Web Payments SDK and hosted checkout in the comparison.
 - **Risks.** Verify permitted collection for IV and combined services, consent, message routing, account linking, deletion effects, external sales and recovery. A shared workspace with separate administrator identities remains an option. No checkout or authentication design has been selected. D14–D18 remain open.
-- **Open questions.** The six original MassageBook questions and four consolidated follow-ups remain unresolved. The [private checklist](ADDITIONAL_CAPABILITIES.md#private-verification) provisionally groups the published topics without assuming the exact wording of the four follow-ups or any answers.
+- **Questions at that milestone.** The six original MassageBook topics and four follow-ups were open. Step 1.9 records [operational answers](MASSAGEBOOK_INTEGRATION.md#owner-verification-checklist) and consolidates residual checks without inferring account configuration.
 
 The [operating baseline](BUSINESS_OPERATIONS.md), [roadmap](ROADMAP.md) and [changelog](../CHANGELOG.md) point to the findings. Research used public sources only. No private records, provider accounts, credentials, live tests, configuration changes or service activations were involved.
 
@@ -94,10 +106,7 @@ The local browser tests blocked external frames and requests. Actual Apple devic
 
 ### Questions for owner review
 
-- Which prices and durations should be visible, and where should customers see eligibility and policies? How should pending appointments, selective deposits and declined prepaid requests be handled?
-- Which logo and photography originals, releases, credits and webfont permissions are available? Which assets should carry forward within the approved brand direction?
-- Who will review therapeutic outcomes, prenatal positioning and safety language, IV claims and combined treatment descriptions? Which third-party embeds and communication channels are suitable under D16?
-- Which legacy URLs and booking expectations need additional checks against actual customer workflows? Decisions D14–D18 remain open. The audit recommendations have not been implemented.
+Use the [prioritized owner questions](DATA_SECURITY_PRIVACY.md#owner-questions) for current blockers and later decisions. Older question lists in the dated audit history describe what was unknown at that time. Keep private evidence outside Git.
 
 ## Phase 0 — Completed initialization record
 
@@ -162,7 +171,7 @@ The review found no blocking conflict between approved decisions. The owner conf
 | Area | Finding or concern | Codex recommendation for review |
 |---|---|---|
 | Release scope | [R05 and R11](REQUIREMENTS.md) cover critical checkout and admin planning. The roadmap allows a separately approved informational release and anticipates a Phase 8 dashboard. | Define acceptance criteria by release and identify which tasks justify custom administration. |
-| Booking, payments and privacy | Remote payment eligibility, processor settings, approval rules, gift balances, actual charges and contract coverage need verification. Duplicate schedules, charges and sensitive disclosures remain risks. | Verify each service and channel, map data flows and identify one authoritative record per obligation. Test failures and refunds only in an authorized sandbox. |
+| Booking, payments and privacy | Current auto-confirmation differs from the future approval goal. Service eligibility, processor configuration, contract coverage and recovery remain unverified. | Review the [risk register](DATA_SECURITY_PRIVACY.md#risk-register), then verify affected routes privately under separate authorization. |
 | Accessibility and reliability | 19 of 29 image elements lack an `alt` attribute. The reviews frame lacks a title. Booking button contrast measured 2.59:1. Mobile navigation and 62 initially hidden elements depend on JavaScript under default motion settings. | Test against the WCAG 2.2 AA target, including keyboard access, contrast, device layouts and script failure. |
 | Content, performance and migration | Branding and service claims need review. Repeated markup can drift. One social icon is 1.34 MB. The site lacks canonical links, meta descriptions and a sitemap. | Verify reuse rights and claims, set measurable performance goals and inventory existing routes and anchors before migration. |
 | Public source and recovery | Source archives passed verification. Repository safeguards and a tested independent recovery process remain outstanding. | Review ignore rules and placeholder configuration at authorized setup. Define recovery objectives and test a restore under D17. |
@@ -181,10 +190,10 @@ The business owner has yet to approve the asset selection, palette, typography, 
 
 ## Recommended next steps
 
-1. Have ChatGPT independently review the published [Step 1.8 assessment](ADDITIONAL_CAPABILITIES.md) and both provider supplements on `develop`. Prioritize service eligibility, payment exposure and suspension coverage.
-2. Use the [private checklist](ADDITIONAL_CAPABILITIES.md#private-verification) to track unresolved questions. Keep private evidence outside Git.
-3. Await further owner authorization after independent review. Provider contact, account checks, tests and implementation remain outside scope. Step 1.9 has not started.
+1. Have ChatGPT independently review the published Step 1.9 revision on `develop`, including the privacy corrections, release checks and risk priorities.
+2. Keep evidence for the [remaining owner questions](DATA_SECURITY_PRIVACY.md#owner-questions) private. Await further owner authorization after independent review.
+3. Stop before Step 1.10. Provider contact, private account checks, tests, configuration changes and implementation remain outside this assignment.
 
 ## Update convention
 
-For each work session record date, phase, completed changes, files or commit, checks actually run and outcomes, blockers, pending decisions and next action. Do not mark work complete merely because it was proposed.
+For each work session record date, phase, completed changes, files or commit, checks actually run and outcomes, blockers, pending decisions and next action. Do not mark work complete merely because it was proposed. In public documentation, preserve generalized business requirements, technical constraints and approved decisions. Omit unnecessary private operational details, even when the owner supplied them for context.
