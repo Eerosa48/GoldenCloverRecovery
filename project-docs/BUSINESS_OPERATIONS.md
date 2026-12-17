@@ -94,7 +94,7 @@ The [free-first policy](PROJECT_OVERVIEW.md) applies to development and ongoing 
 
 ### Owner goals for accounts and communication
 
-- Let guests book and purchase. Require applicable intake for guest appointments and offer account creation after a guest interaction. Gift recipients follow the separate process in section E.
+- Let guests book and purchase. Require applicable intake for guest appointments. Keep eligible guest checkout independent of customer accounts and dashboards. Offer registration after a guest interaction only when approved, enabled and available. See [R07.01](REQUIREMENTS.md#r0701-offer-eligible-digital-purchases-to-guests).
 - Support account creation, editing and deletion requests. Show customers their appointments, purchases, gift cards, invoices and appropriate account details in a dashboard.
 - Verify sensitive contact changes and allow administrative review. Preserve enough change history for accountability while restricting access and observing applicable retention and deletion requirements. Support privacy requests and applicable deletion workflows.
 - Let the business classify customers internally as new, returning, frequent or deposit-required. **Keep loyalty rewards, referral programs and points disabled initially.**
@@ -119,7 +119,7 @@ The [free-first policy](PROJECT_OVERVIEW.md) applies to development and ongoing 
 
 | Stage | Desired handling |
 |---|---|
-| Choose | Offer monetary digital gift cards in preset or custom amounts, single-service certificates and custom multi-service gift packages. Consider a gift option for eligible cart items. Support configurable prepaid packages, bundle prices and quantity discounts. |
+| Choose | Offer monetary digital gift cards in preset or custom amounts, single-service certificates and custom multi-service gift packages. Subject to commerce approval and issuer support, let the buyer convert eligible cart selections into one digital gift certificate before appointment intake under [R07.02](REQUIREMENTS.md#r0702-sell-the-promised-kind-of-gift). Support configurable prepaid packages, bundle prices and quantity discounts. |
 | Purchase | Purchasers, including guests, do not complete intake on a recipient's behalf. Disclose recipient intake and appointment approval requirements before purchase and on the certificate. **A gift guarantees neither an appointment nor clinical eligibility.** |
 | Deliver | Allow personal messages, scheduled delivery, redemption links, QR codes and optional account linking. |
 | Redeem | Maintain secure records of issuance, remaining money, service entitlements and redemption. Prevent duplicate or unauthorized use. Track gift balances and rights to services separately from physical stock. |

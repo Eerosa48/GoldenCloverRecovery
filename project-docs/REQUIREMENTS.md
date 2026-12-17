@@ -1,8 +1,8 @@
 # Requirements
 
-Phase 1 · Step 1.10 · 2026-12-17 · **For independent review** · [Feature controls](#independent-feature-management) · [Scope](#release-scope) · [Coverage](#coverage-map) · [Verification](#verification) · [Open choices](#decisions-and-dependencies)
+Phase 1 · Step 1.11 · 2026-12-17 · **Approved planning baseline** · [Feature controls](#independent-feature-management) · [Scope](#release-scope) · [Coverage](#coverage-map) · [Verification](#verification) · [Open choices](#decisions-and-dependencies)
 
-The [project goals](PROJECT_OVERVIEW.md) are a cohesive customer experience, straightforward business administration and affordable upkeep. The [decision log](DECISIONS.md) governs conflicts. R01–R14 below retain their approved wording and priority. The owner approved independent feature management under R03 and D21. The detailed subdivisions, release groupings and acceptance cases are proposals. Implementation choices remain open for Phase 2. No case here records an executed test, approved implementation or release date.
+The [project goals](PROJECT_OVERVIEW.md) are a cohesive customer experience, straightforward business administration and affordable upkeep. The [decision log](DECISIONS.md) governs conflicts. R01–R14 below retain their approved wording and priority. D21 requires independent feature management under R03. [D22](DECISIONS.md#phase-1-closure) records the approved audit baseline and initial scope. Detailed cases and later phase assignments remain proposals. This approval grants no implementation or deployment authority.
 
 ## Approved requirements
 
@@ -31,13 +31,13 @@ The [project goals](PROJECT_OVERVIEW.md) are a cohesive customer experience, str
 
 ## Release scope
 
-**Core** proposes a separately deployable informational site. Keep reviewed source in GitHub. Use static-first Astro, HTML, centralized CSS and TypeScript with minimal client scripts under the [architecture direction](ARCHITECTURE.md). Deliver approved Home, About, Services, Contact and Credits content, responsive navigation, recognizable styling, accessible actions, search metadata, legacy URLs, direct contact and the attributed MassageBook handoff with a visible alternative. Keep one booking authority. Visitors need no Golden Clover Recovery (GCR) account. The provider may require its own account.
+**The owner approved a separately deployable informational site as the initial development scope.** Keep reviewed source in GitHub. Use static-first Astro, HTML, centralized CSS and TypeScript with minimal client scripts under the [architecture direction](ARCHITECTURE.md). Deliver approved Home, About, Services, Contact and Credits content, responsive navigation, recognizable styling, accessible actions, search metadata, legacy URLs, direct contact and the attributed MassageBook handoff with a visible alternative. Keep one booking authority. Visitors need no Golden Clover Recovery (GCR) account. The provider may require its own account.
 
-The proposed minimum covers all subdivisions of R01–R03 plus R04.01–R04.02, R06.01–R06.02, R06.04–R06.08, R08.01 and R10.01–R10.02. Apply R14 and check the disabled state of every omitted feature. This scope requires no new forms, database, calendar sync, checkout, login, dashboard, analytics or embeds. Owner-approved public content settings and a documented manual suspension procedure can suffice initially. An earlier release still needs the applicable Phase 9 checks, Phase 10 authorization and a Phase 11 maintenance plan.
+The 31 core items cover all of R01–R03 plus R04.01–R04.02, R06.01–R06.02, R06.04–R06.08, R08.01 and R10.01–R10.02. Apply R14 and check the disabled state of every omitted feature. This scope requires no new forms, database, calendar sync, checkout, login, dashboard, analytics or embeds. Owner-approved public content settings and a documented manual suspension procedure can suffice initially. An earlier release still needs the applicable Phase 9 checks, Phase 10 authorization and a Phase 11 maintenance plan.
 
 | Scope label | When the checks apply | Simplest starting point |
 |---|---|---|
-| Core | Minimum above, repeated where later features affect the same behavior | Static content, direct links, private operational procedures and protected release rehearsal |
+| Core | Initial scope above, repeated where later features affect the same behavior | Static content, direct links, private operational procedures and protected release rehearsal |
 | Later | Separate release proposal, subject to scope approval | Use provider tools first. Evaluate messaging in Phase 5, commerce in 6, management in 7 and administration in 8. |
 | Conditional | Only if included or the stated exposure exists. All related safeguards then apply before use. | Verify provider support and permissions first. Omit optional flows that cannot pass. |
 | Deferred | No implementation phase assigned. Check continued absence and existing obligations. | Preserve issuer support. Seek a new decision before changing scope. |
@@ -68,9 +68,9 @@ For each candidate record revision, criterion ID, setup, device or provider, exp
 
 ## Decisions and dependencies
 
-1. **Review now.** Confirm the proposed release boundary and gaps. Keep the [prioritized private questions](DATA_SECURITY_PRIVACY.md#owner-questions) open for existing payment eligibility, especially IV and combinations, disclosures, continuity, incident contacts and access recovery. An unresolved essential route blocks the affected release. No private account checks are authorized here.
+1. **Review now.** Keep the [prioritized private questions](DATA_SECURITY_PRIVACY.md#owner-questions) open for existing payment eligibility, especially IV and combinations, disclosures, continuity, incident contacts and access recovery. An unresolved essential route blocks the affected release. No private account checks are authorized here.
 2. **Before design and release.** D20 requires recognition and owner sign-off. Resolve the measured contrast issue through accessible variations. Approve assets, claims, prices and durations shown, location fields, map, directions, reviews, contact paths and verification targets separately. D16 covers applicable privacy review, D17 recovery and D18 hosting details for the Cloudflare target. D15 stays open until a safe migration.
-3. **Before expanding.** Current automatic confirmation conflicts with the desired prior review under R04.04. Verify each channel and whether staff-assisted fallback is acceptable. Resolve money versus service gifts, guest access, deposit and reversal rules, messaging permissions and the value of custom admin. Compare the owner’s shared login preference with individually accountable access. D14 leaves the need for Supabase and its suitability open. D18 leaves APIs, catalog, booking, communications and admin identity open.
+3. **Before expanding.** Current automatic confirmation conflicts with the desired prior review under R04.04. Verify each channel and whether staff-assisted fallback is acceptable. Verify issuer support for money versus service gifts, guest booking options, deposit and reversal rules, messaging permissions and the value of custom admin. Compare the owner’s shared login preference with individually accountable access. D14 leaves the need for Supabase and its suitability open. D18 leaves APIs, catalog, booking, communications and admin identity open.
 4. **Across phases.** Apply the D10 and D19 target of zero additional fixed monthly website infrastructure cost and the [paid service review](PROJECT_OVERVIEW.md#free-first-development-and-operations). Reuse a verified provider capability if it passes the same applicable cases. Never lower a required safeguard to meet the cost target. D01, D02, D08 and D12 govern reviews, tests and release authority. D13 concerns model preferences only.
 
 ## Independent feature management
@@ -126,7 +126,7 @@ Numbers follow the [Step 1.9 register](DATA_SECURITY_PRIVACY.md#risk-register), 
 | 6. Unauthorized access | R03.07, R06.09, R11.01 |
 | 7. Loss of records or rights | R03.09, R04.02, R06.05, R09.02, R12.01 |
 | 8. Duplicate collection or credit | R05.03, R05.06, R07.03, R07.05 |
-| 9. Incomplete suspension | R03.09, R03.10, R06.06, R11.06 |
+| 9. Incomplete suspension | R03.09, R03.10, R06.05, R06.06, R06.07, R11.06 |
 | 10. Unsafe guest linking | R13.01, R06.09 |
 | 11. Unauthorized or duplicate notices | R08.02, R08.03 |
 
@@ -302,7 +302,7 @@ The public build consumes only approved content. Keep credentials, internal sett
 **Needs** — R04.02, R06.05, restricted configuration history and responsible operators for each provider.
 
 - **R03.09-A** Pause new activity. Compare appointment records, outstanding obligations, gift certificates, membership entitlements, financial and transaction history, inventory history and required audit records before and after. Counts and balances must match except for verified intervening activity. Demonstrate authorized support, redemption, refunds, disputes and recovery.
-- **R03.09-B** Reactivate a disabled feature by restoring a reviewed setting from history. Verify actor, time, reason, scope, prior and resulting state and outcome. Recheck current permissions, dependencies, provider readiness and obligations. Only the requested function resumes. A conflict leaves it paused without rolling back records or restarting old jobs.
+- **R03.09-B** Restore a previous setting for review. Record actor, time, reason, scope, prior and resulting state and outcome. Keep emergency suspensions in force. Require current owner authorization, dependency and safety checks, provider readiness and reconciliation of existing obligations before reactivation. Resume only the approved function. On conflict keep it paused without reversing records or restarting old jobs.
 
 ### R03.10 Fail safely and control emergency recovery
 
@@ -311,7 +311,7 @@ The public build consumes only approved content. Keep credentials, internal sett
 **Needs** — R03.05, R06.06, R06.07, designated responders and approved suspension and reopening procedures.
 
 - **R03.10-A** Supply missing, invalid, conflicting and unavailable configuration. No optional feature becomes enabled by default. Reject unsafe deployments, stop affected new operations when safety is uncertain and alert the operator privately. Preserve unaffected core tasks and authorized recovery access.
-- **R03.10-B** Rehearse a single-feature stop and master suspension. Clear controlled caches and test stale clients and direct routes. Block affected new work at execution. Hold affected jobs and queues. Check each provider separately. Reconcile in-flight transactions once and retain protected support. Reopen in authorized stages. Recheck intent, expiry, consent and duplication before releasing held work. Verify no duplicate charges, sends or bookings.
+- **R03.10-B** Rehearse a single-feature stop and master suspension. Clear controlled caches and test stale clients and direct routes. Block affected new work at execution. Hold affected jobs and queues. Check each provider separately. Reconcile in-flight transactions once and retain protected support. Verify the stop survives restoration under R06.05-B. Reopen in authorized stages under R03.09-B. Recheck intent, expiry, consent and duplication before releasing held work. Verify no duplicate charges, sends or bookings.
 
 ## R04 Scheduling and care boundaries
 
@@ -485,7 +485,7 @@ Protect public output, preview access and recovery material from the first relea
 **Needs** — Scope-specific loss and downtime objectives, custody, schedule and D17.
 
 - **R06.05-A** Restore source and assets independently in isolation. Rebuild a known revision and verify critical paths. For later data verify approved exports, encrypted copies, separate keys, integrity, access and provider recovery limits. Time each recovery and compare data loss and downtime with approved limits.
-- **R06.05-B** Simulate missing files, inaccessible providers and stale backups. Report gaps, use the approved continuity procedure and hold affected writes. Reapply withdrawals and deletions before reopening. An export alone cannot prove restoration.
+- **R06.05-B** Simulate missing files, stale backups and provider outages. Report gaps, exercise the continuity procedure and hold unsafe writes. With an emergency stop active, separately restore an earlier build, deployment, configuration revision and backup that each allowed the feature. Verify zero reactivation via pages, direct requests, caches or jobs. If current suspension status is unknown, keep the feature off. Reapply withdrawals and deletions before reopening under R03.09-B. An export alone cannot prove restoration.
 
 ### R06.06 Detect and contain incidents
 
@@ -503,7 +503,7 @@ Protect public output, preview access and recovery material from the first relea
 **Needs** — Release manifest, protected rehearsal, R06.05 and owner authorization.
 
 - **R06.07-A** Run documented build and type checks, review the exact artifact, execute applicable cases and rehearse the approved transition and rollback on a protected copy. Compare legacy paths, booking parameters, domain handling and privacy after each switch. Record which checks need repetition immediately after an authorized release.
-- **R06.07-B** Stop release if any required check fails, remains blocked or lacks approval. Simulate a broken destination and restore the approved prior artifact and settings. Obtain explicit authorization before production changes, including DNS and rollback.
+- **R06.07-B** Stop release if any required check fails, remains blocked or lacks approval. Simulate a broken destination and restore the approved prior artifact and settings while preserving current emergency stops under R06.05-B. Obtain explicit authorization before production changes, including DNS and rollback.
 
 ### R06.08 Maintain the released scope
 
@@ -529,21 +529,21 @@ Separate an issuer’s monetary balance from rights to services or visits. Prote
 
 ### R07.01 Offer eligible digital purchases to guests
 
-**Later · Priority High · Phase 6** · D06 · Devices + Sandbox
+**Later · Priority High · Phase 6** · D06 D21 · Devices + Sandbox
 
 **Needs** — R05.01–R05.03, approved catalog and tax treatment.
 
-- **R07.01-A** Find eligible items, edit a cart, review totals and complete a purchase without a GCR login. The confirmation matches the verified order. Offer account creation separately. Enable or disable items, categories and the store independently.
-- **R07.01-B** Recheck stale carts and direct links. Block disabled or incompatible combinations, preserve prior order history and explain remaining options. No online physical orders, shipping or pickup in the initial storefront.
+- **R07.01-A** As a guest, find eligible items, edit the cart, review totals and complete checkout without a GCR login. Repeat with customer accounts, registration and dashboards disabled, unavailable or unfinished, individually and together. In each case the confirmation matches the verified order. Offer optional account creation after purchase only when approved, enabled and working.
+- **R07.01-B** Enable and disable items, categories and the store independently. Recheck stale carts and direct links. Block disabled or incompatible combinations, preserve prior order history and explain remaining options. No online physical orders, shipping or pickup in the initial storefront.
 
 ### R07.02 Sell the promised kind of gift
 
 **Conditional · Priority High · Phase 6** · D06 D07 · Review + Sandbox
 
-**Needs** — Issuer support, recipient terms and permitted redemption routes.
+**Needs** — Future commerce approval, issuer support for the selected items, recipient terms and permitted redemption routes, D16 D18.
 
-- **R07.02-A** Distinguish preset or custom monetary amounts from a single service or multi-service entitlement. Before purchase and on the certificate disclose recipient intake, approval and eligibility conditions. Purchasers never complete recipient intake.
-- **R07.02-B** Reject invalid amounts, unsupported mixes and ambiguous entitlements. Never issue a monetary card as a guaranteed visit, reservation or clinical clearance. Retain confirmed provider offers if the custom option is unavailable.
+- **R07.02-A** Before appointment intake, let the purchaser convert one eligible service or a supported combination of selected cart items into one digital gift certificate. Verify the selection and total. Disclose the exact entitlement, issuer restrictions, redemption terms, recipient intake, eligibility and appointment approval requirements before payment and on the certificate. The recipient completes applicable intake under R04.07 when seeking care. The purchaser never answers on the recipient’s behalf.
+- **R07.02-B** Reject unsupported combinations, invalid amounts and ambiguous entitlements before charging. Never substitute a preset or custom monetary balance for promised services. No gift guarantees a reservation or clinical clearance. If conversion is unavailable, preserve the cart and any supported issuer options. Verify each supported certificate under R07.03.
 
 ### R07.03 Issue, deliver and redeem value once
 

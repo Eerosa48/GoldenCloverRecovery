@@ -1,6 +1,6 @@
 # Architecture
 
-Status: approved direction; implementation details pending audit and validation.
+The owner approved the informational site as the [initial development scope](DECISIONS.md#phase-1-closure). Detailed architecture and implementation choices remain open.
 
 ## Current baseline
 GitHub Pages publishes `main:/docs` at goldencloverrecovery.com. Existing HTML/CSS/assets and CNAME remain untouched while the new site is developed. Baseline commit: `fa105eaf6124a3e15d1ec4868d0322f808723562` (owner's Git verification, 2026-12-14).

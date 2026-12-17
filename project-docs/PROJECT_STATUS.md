@@ -1,10 +1,10 @@
 # Project status
 
-Last updated 2026-12-17 · **Phase 1 audit in progress — Step 1.10 documentation complete, awaiting independent review**
+Last updated 2026-12-17 · **Phase 1 complete and owner-approved · Independent closure review pending**
 
 **Phase 0 is complete.** The owner reported that ChatGPT independently reviewed [`d2c4c1f`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/d2c4c1fc4c9b20b9749009c87da49c6763353c66) on `develop` and confirmed all eleven initialization steps, the three verified backups, the collaboration workflow and unchanged production at `fa105ea`.
 
-**Current milestone.** The owner reported ChatGPT’s independent approval of Step 1.9 at [`9e015b0`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/9e015b01d8ba552c842dc61d9d1dfe53b2ff80dd) with one documentation correction. Step 1.10 began on clean `develop` at that revision, matching GitHub. The owner approved [independent feature management](DECISIONS.md#2026-12-17--independent-feature-management) and authorized one documentation commit on `develop` after validation. Step 1.11 remains unstarted.
+**Current milestone.** The owner reported ChatGPT’s independent approval of [Step 1.10 at `452af6a`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/452af6a9133d6b9d2a70abd836be3e1feba8bb35). [D22](DECISIONS.md#phase-1-closure) records the approved planning baseline and informational scope. [Phase 2 handoff](#phase-2-handoff) prepared. No Phase 2 work has begun.
 
 ## Development workflow — Recovery-first initiative concluded
 
@@ -35,14 +35,23 @@ Final validation covered the eight intended paths, PowerShell syntax, script has
 | [1.7 Square integration investigation](SQUARE_INTEGRATION.md) | Compared U.S. payment and gift routes, appointment interoperability, administration, fees, privacy, technical controls, recovery and long-term booking alternatives. Step 1.9 updates the operational baseline. |
 | [1.8 Additional business capabilities](ADDITIONAL_CAPABILITIES.md) | Compared six business areas and documented provider limits, costs, risks, priorities, proposed phases and outstanding checks. Account and live workflow validation remain open. |
 | [1.9 Data, security and privacy](DATA_SECURITY_PRIVACY.md) | Reconciled six owner answers and public menu observations. Mapped records, provider boundaries, release checks, incident response, recovery and eleven prioritized risks. |
-| 1.10 Requirements and acceptance criteria | Completed the [coverage map](REQUIREMENTS.md#coverage-map) and proposed release checks, including D21. Independent review remains open. |
+| [1.10 Requirements and acceptance criteria](REQUIREMENTS.md#coverage-map) | Completed the coverage map and proposed checks, including D21. Independently reviewed and approved at `452af6a`. |
+| [1.11 Final audit review and approval](DECISIONS.md#phase-1-closure) | Reviewed Steps 1.1–1.10 against the Phase 1 exit criteria. No material blocker to architecture planning remains. |
+
+### Step 1.11 — 2026-12-17
+
+- **Reconciliation.** Eligible guest checkout must work without customer accounts, registration or dashboards. R07.01–R07.02 keep cart-to-gift conversion conditional on future commerce approval and issuer support. R03.09–R03.10 and R06.05–R06.07 keep emergency stops in force across restores and rollbacks.
+- **Scope.** The owner approved the [informational site](REQUIREMENTS.md#release-scope) first. MassageBook remains the booking authority. Acceptance criteria remain proposals. Implementation, spending and deployment require separate authorization.
+- **Verification.** Started on clean `develop` at `452af6a`, matching GitHub. Checked all 24 areas and eleven risks, R01–R14, 73 subdivisions, 146 proposed criteria, decision history, internal links, Markdown formatting and the documentation-only diff. The public-repository review found no private records or credentials. The 36 production files match `origin/main` at `fa105ea` apart from three known Windows line endings. No application build or type checks apply. No provider, live, device or security testing.
 
 ### Step 1.10 — 2026-12-16 to 2026-12-17
+
+The owner reported ChatGPT’s independent approval of Step 1.9 at [`9e015b0`](https://github.com/Eerosa48/GoldenCloverRecovery/commit/9e015b01d8ba552c842dc61d9d1dfe53b2ff80dd) with one documentation correction. Step 1.10 began on clean `develop` at that revision, matching GitHub.
 
 - **Scope.** The [requirements document](REQUIREMENTS.md) retains the 14 approved priorities and descriptions. The 24 areas map to 73 proposed subrequirements and 146 acceptance criteria. The proposed 31 core items include the original 25 plus six feature management requirements. Preserve the attributed booking handoff. Additional safeguards apply to any optional feature enabled. Exclusions always apply.
 - **Modularity.** [R03.05–R03.10](REQUIREMENTS.md#independent-feature-management) add twelve scenarios for independent feature changes, failure handling, private previews, accessibility, existing obligations and recovery. [Phase 2 options](ARCHITECTURE.md#feature-controls), the [design review](DESIGN_SYSTEM.md#how-to-compare-the-options) and [security checklist](SECURITY.md#data-boundaries-and-access) preserve simple configuration and mandatory safeguards. No flag platform, runtime service or dashboard is required for the informational scope.
 - **Correction.** The [privacy assessment](DATA_SECURITY_PRIVACY.md#embedded-services-and-location-privacy) covers the Contact Google Map, Home MassageBook reviews and separate directions links. Proposed checks separate map visibility, location publication and review presentation, including zero requests from disabled features and no disclosure of withheld details.
-- **Open items.** Review the proposed boundaries, existing service and payment permissions, public content choices and recovery responsibilities. The [roadmap](ROADMAP.md#phase-1-audit-sequence) reserves final audit review for Step 1.11. D14–D18 remain pending. No final design, account model, performance budget or release approved.
+- **Open at that milestone.** Review the proposed boundaries, existing service and payment permissions, public content choices and recovery responsibilities. The [roadmap](ROADMAP.md#phase-1-audit-sequence) reserved final audit review for Step 1.11. D14–D18 remain pending. No final design, account model, performance budget or release approved.
 
 **Verification.** Checked unchanged parent wording and priorities, unique IDs and case pairs, all 24 areas, eleven risks, twelve feature scenarios, dependencies and decision status. Markdown rendering, local references, whitespace, diff scope and public-repository privacy checks passed. Before publication, GitHub matched `develop` at `9e015b0` and `main` at `fa105ea`. All 36 production files match `origin/main` apart from the three known Windows line endings. Local HTML retains the twelve attributed booking links, both frames and six directions links. No application build or type checks apply. No live, device, provider, payment or security tests were run.
 
@@ -118,7 +127,7 @@ The local browser tests blocked external frames and requests. Actual Apple devic
 
 ### Questions for owner review
 
-Use the [scope and dependency review](REQUIREMENTS.md#decisions-and-dependencies) and [prioritized owner questions](DATA_SECURITY_PRIVACY.md#owner-questions) for current blockers and later decisions. Older question lists in the dated audit history describe what was unknown at that time. Keep private evidence outside Git.
+Use the [scope and dependency review](REQUIREMENTS.md#decisions-and-dependencies) and [prioritized owner questions](DATA_SECURITY_PRIVACY.md#owner-questions) for release prerequisites and later decisions. Older question lists in the dated audit history describe what was unknown at that time. Keep private evidence outside Git.
 
 ## Phase 0 — Completed initialization record
 
@@ -168,7 +177,7 @@ ChatGPT prepared the initial documentation. After publication, the owner reporte
 
 ## Approved direction and collaboration
 
-[D01–D13 and D19–D21](DECISIONS.md) govern this work. Maintain independent feature control and existing obligations. Preserve `docs/` and production settings until an approved migration. Use static-first Astro, HTML, CSS, TypeScript and reusable design tokens. Cloudflare is the hosting target. Retain MassageBook as the single booking calendar initially. Use Square-backed checkout where appropriate with server-side verification and no raw card handling. Prefer provider dashboards until custom administration is justified.
+[D01–D13 and D19–D22](DECISIONS.md) govern this work. Maintain independent feature control and existing obligations. Preserve `docs/` and production settings until an approved migration. Use static-first Astro, HTML, CSS, TypeScript and reusable design tokens. Cloudflare is the hosting target. Retain MassageBook as the single booking calendar initially. Use Square-backed checkout where appropriate with server-side verification and no raw card handling. Prefer provider dashboards until custom administration is justified.
 
 Target $0 in additional fixed monthly website infrastructure costs. Expenses require approval. Keep secrets, customer and medical data, private exports and backups outside Git. Exclude AI chatbots and custom medical records. Combine build and type checks with manual desktop, iPhone and iPad testing. Initialization authorizes no application setup, service signup, paid plan, hosting change or deployment.
 
@@ -182,29 +191,31 @@ The review found no blocking conflict between approved decisions. The owner conf
 
 | Area | Finding or concern | Codex recommendation for review |
 |---|---|---|
-| Release scope | R05 is Critical for checkout. R11 is High for admin planning. The roadmap permits a separate informational release. | Review the [Step 1.10 scope](REQUIREMENTS.md#release-scope) and identify which tasks justify custom administration. |
+| Release scope | The [initial scope](REQUIREMENTS.md#release-scope) preserves the booking handoff. R05 remains Critical for future checkout and R11 High for admin planning. | Revisit provider support and permissions before adding transactions or custom administration. |
 | Booking, payments and privacy | Current auto-confirmation differs from the future approval goal. Service eligibility, processor configuration, contract coverage and recovery remain unverified. | Review the [risk register](DATA_SECURITY_PRIVACY.md#risk-register), then verify affected routes privately under separate authorization. |
 | Accessibility and reliability | 19 of 29 image elements lack an `alt` attribute. The reviews frame lacks a title. Booking button contrast measured 2.59:1. Mobile navigation and 62 initially hidden elements depend on JavaScript under default motion settings. | Test against the WCAG 2.2 AA target, including keyboard access, contrast, device layouts and script failure. |
 | Content, performance and migration | Branding and service claims need review. Repeated markup can drift. One social icon is 1.34 MB. The site lacks canonical links, meta descriptions and a sitemap. | Verify reuse rights and claims, set measurable performance goals and inventory existing routes and anchors before migration. |
 | Public source and recovery | Source archives passed verification. Repository safeguards and a tested independent recovery process remain outstanding. | Review ignore rules and placeholder configuration at authorized setup. Define recovery objectives and test a restore under D17. |
 
-## Pending decisions requiring owner approval
+## Phase 2 handoff
 
-The following remain open in the [decision log](DECISIONS.md). The recommendations above do not change their status.
+The [audit record](#phase-1--website-and-business-audit) is complete. Follow the [free-first, static-first direction](#approved-direction-and-collaboration) and D21. Keep `main:/docs`, hosting and DNS unchanged. Start with the five public pages, legacy URLs, accessible navigation, direct contact and the existing MassageBook link with both attribution parameters. Keep map, location fields and reviews independently controllable. No new checkout, login, database or dashboard is needed for this scope.
 
-- **D14** — Whether Supabase is necessary and suitable for application data or authentication.
-- **D15** — Repository visibility after a safe hosting migration.
-- **D16** — Applicable healthcare, privacy, provider contract, communications and commerce obligations.
-- **D17** — Backup schedule, off-site storage, recovery targets and supported provider exports.
-- **D18** — Final Square APIs, booking provider, communications, admin authentication, catalog and hosting configuration.
+### Recommended sequence after authorization
 
-The business owner has yet to approve the asset selection, palette, typography, navigation and layouts described in the [design system](DESIGN_SYSTEM.md).
+1. **First assignment · Architecture proposal only.** Map the 31 core items to public routes, approved content fields, shared Astro components, centralized CSS tokens and feature dependencies. Identify private boundaries, safe defaults and how to preview or omit a feature. Use the map and reviews to illustrate independent failure and recovery. Compare simple native options before proposing dependencies.
+2. **Prepare for design.** Once page responsibilities, component states, responsive constraints and accessibility checks are agreed, seek authorization for the [Phase 3 comparison](DESIGN_SYSTEM.md#how-to-compare-the-options). Use the owner-held references privately. Future commerce and identity choices need not delay visual exploration.
+3. **Complete the architecture review.** Evaluate protected previews, Cloudflare hosting options, cost, verification and migration with rollback and recovery. Record trade-offs and obtain approval before setup or implementation.
 
-## Recommended next steps
+### Pending decisions requiring owner approval
 
-1. Have ChatGPT independently review the published Step 1.10 revision on `develop`, particularly the proposed informational minimum, D21 safeguards and restoration scenarios.
-2. Review remaining choices with the owners. Keep private evidence outside Git and await further authorization.
-3. Stop before Step 1.11. Final audit review and approval require separate authorization. No implementation or provider changes.
+- **Before affected previews or publication.** Review asset rights, claims, public fields, permitted handoffs and disclosures under D16. Address the [private operational questions](DATA_SECURITY_PRIVACY.md#owner-questions) separately. Resolve D18 hosting details before setup and D17 backup, off-site storage, export and restore objectives before reliance. Require design sign-off and separate release approval.
+- **Before expanding functionality.** Evaluate the need for Supabase under D14 only if application data or authentication is justified. Verify D16 contracts, privacy and service eligibility, D17 provider recovery and D18 booking, payments, catalog, communications and administrative identity choices for each proposed change.
+- **After safe migration.** Reconsider repository visibility under D15. Keep the current public-repository safeguards in force.
+
+### Recommended next steps
+
+Await ChatGPT’s independent review of the published closure and explicit owner authorization. For the transition, open a fresh thread in the same checkout at the owner’s discretion. Start read-only, reread [AGENTS.md](../AGENTS.md) and its required documents, verify the reviewed SHA, GitHub branches, working tree and production comparison, then confirm scope. Follow the [recovery procedure](CONTEXT_MANAGEMENT.md) even without the optional hook. No thread transition grants authority.
 
 ## Update convention
 

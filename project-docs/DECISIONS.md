@@ -36,4 +36,10 @@ Initial record, 2026-12-14. Approved decisions reflect the owners' conversation;
 |---|---|---|
 | D21 | Approved | The owner requires independent control of optional features throughout the website’s lifecycle under [R03](REQUIREMENTS.md#independent-feature-management). Develop, preview, enable, disable, maintain and restore each feature without unnecessary disruption to unrelated functions. Respect dependencies, existing obligations and mandatory safeguards. This supports incremental releases and limits the impact of failures. More controls add testing and upkeep, so prefer the simplest sufficient mechanism under D04 and D19. [Phase 2 evaluation](ARCHITECTURE.md#feature-controls) will determine the implementation. |
 
+## Phase 1 closure
+
+| ID | Status | Decision and trade-offs |
+|---|---|---|
+| D22 | Approved | On 2026-12-17 the owner approved the reconciled Phase 1 findings as the planning baseline and the [informational website](REQUIREMENTS.md#release-scope) as the initial development scope. Preserve the attributed MassageBook handoff and D21 controls. This lets public design and content proceed independently of future commerce, accounts and administration. Proposed acceptance cases still need validation. D14–D18 remain pending. Phase 2 work, implementation, final design, spending, provider changes and production release require separate authorization. |
+
 Append new decisions with date, status, rationale, trade-offs and owner approval. Do not rewrite history to make unapproved proposals appear approved.
